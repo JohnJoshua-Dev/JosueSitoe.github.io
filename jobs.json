@@ -1,0 +1,3149 @@
+{
+ "updatedAt": "2026-12-26T11:22:28.332Z",
+ "sources": {
+  "emprego.co.mz": {
+   "ok": true,
+   "fetched": 1
+  },
+  "Himalayas": {
+   "ok": true,
+   "fetched": 207
+  },
+  "Remotive": {
+   "ok": true,
+   "fetched": 11
+  },
+  "Jobicy": {
+   "ok": true,
+   "fetched": 100
+  },
+  "Remote OK": {
+   "ok": true,
+   "fetched": 100
+  }
+ },
+ "jobs": [
+  {
+   "id": "mz-junior-software-developer",
+   "source": "emprego.co.mz",
+   "title": "Junior Software Developer",
+   "company": "Empresa visível com conta CV Pro",
+   "location": "Maputo, MZ",
+   "url": "https://www.emprego.co.mz/vaga/junior-software-developer/",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "deadline": "2026-12-31T00:00:00.000Z",
+   "tags": [
+    "Tecnologias de Informação e Telecomunicações"
+   ],
+   "summary": "Junior Software Developer - Empresa visível com conta CV Pro, Maputo. Detalhes completos disponíveis com uma conta CV Pro",
+   "score": 30,
+   "matched": [],
+   "missing": [],
+   "eligible": true,
+   "local": true,
+   "lang": "pt",
+   "firstSeen": "2026-12-17T19:38:26.199Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/php-laravel-developer-9548583357",
+   "source": "Himalayas",
+   "title": "PHP (Laravel) developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/php-laravel-developer-9548583357?utm_source=api",
+   "posted": "2026-12-11T16:42:15.000Z",
+   "deadline": "2027-02-09T16:42:15.000Z",
+   "tags": [
+    "PHP-Developer",
+    "Laravel-Developer",
+    "Backend-Engineer",
+    "Web-Developer",
+    "Software-Developer",
+    "PHP-Symfony-Developer",
+    "PHP-Full-Stack-Developer",
+    "Developer"
+   ],
+   "summary": "Hivex is a dynamic and innovative IT company dedicated to delivering cutting-edge solutions and exceptional service to our clients. We are passionate about technology and are looking for experienced and skilled PHP (Laravel) Developer to join our development team.\n Requirements: \n 5+ years of professional experience in PHP development with a strong focus on the Laravel framework.\n Experience with modern PHP development tools (Composer, PHPUnit, Laravel Mix).\n Strong knowledge of relational databases (MySQL, PostgreSQL) and database design.\n Experience with RESTful APIs and integration with third-party services.\n Knowledge of version control systems (Git, GitHub, GitLab, Bitbucket)\n English l",
+   "score": 97,
+   "matched": [
+    "SQL",
+    "PostgreSQL",
+    "MySQL",
+    "PHP",
+    "Laravel",
+    "REST APIs",
+    "Git",
+    "Testes"
+   ],
+   "missing": [
+    "symfony"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-11T21:35:33.418Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/ex-parte/jobs/lead-web-developer-8538340156",
+   "source": "Himalayas",
+   "title": "Lead Web Developer",
+   "company": "Ex Parte",
+   "location": "150 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/ex-parte/jobs/lead-web-developer-8538340156?utm_source=api",
+   "posted": "2026-12-21T22:26:53.000Z",
+   "deadline": "2027-02-19T22:26:53.000Z",
+   "tags": [
+    "Web-Engineer",
+    "Web-Developer",
+    "Engineering",
+    "Computer-Software",
+    "Frontend-Development",
+    "Web-Development",
+    "Web-Development-Lead",
+    "Web-Development-Team-Lead"
+   ],
+   "summary": "You’ll lead a web team that owns the AI self-service portal and the related set of microservices. You’ll work with a cross-functional team of engineers to contribute to our UI/UX. We are building a cloud offering that includes UI/UX flows typical of a SaaS app.\n In this role, you can expect to:\n Build high-quality and performant user interfaces that drive product-specific functionality at ExParte AI Platform\n Collaborate with product designers on shaping the flows during the design process\n Collaborate with other front end engineers in the organization around best practices and shared components\n Collaborate with other engineers driving API changes necessary to build the best UX for our user",
+   "score": 88,
+   "matched": [
+    ".NET",
+    "T-SQL",
+    "SQL",
+    "Python",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "HTML/CSS",
+    "Power BI"
+   ],
+   "missing": [
+    "typescript",
+    "azure",
+    "ci/cd",
+    "azure devops"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/middle-full-stack-developer-7114667442",
+   "source": "Himalayas",
+   "title": "Middle Full stack developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/middle-full-stack-developer-7114667442?utm_source=api",
+   "posted": "2026-12-11T16:42:30.000Z",
+   "deadline": "2027-02-09T16:42:30.000Z",
+   "tags": [
+    "Full-Stack-Developer",
+    "Full-Stack-Engineer",
+    "Web-Developer",
+    "Software-Developer",
+    "Mid-Level-Fullstack-Software-Development-Engineer",
+    "Full-Stack-Developer-(JavaScript-Python)",
+    "Full-Stack-Developer-(JavaScript-React-Node.Js)",
+    "Full-Stack-Web-Developer"
+   ],
+   "summary": "We are looking for a talented and experienced Full Stack Developer to join our creative team and contribute to the development of cutting-edge solutions that align with our commitment to excellence. \n Requirements:\n 5+ years of experience as a Fullstack Developer with a focus on React, Redux, Node.js, and Nest.js.\n Strong proficiency in JavaScript/TypeScript.\n Experience with RESTful API design and implementation.\n Familiarity with database systems (e.g., MongoDB, MySQL).\n Solid understanding of front-end technologies, including HTML5, CSS3, and responsive design.\n Knowledge of version control systems (e.g., Git).\n Experience with code bundlers (e.g., Webpack) and package managers (e.g., npm",
+   "score": 84,
+   "matched": [
+    "SQL",
+    "MySQL",
+    "Python",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "HTML/CSS",
+    "Git"
+   ],
+   "missing": [
+    "typescript",
+    "mongodb"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-11T21:35:33.418Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/senior-full-stack-developer-7060005633",
+   "source": "Himalayas",
+   "title": "Senior Full Stack developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/senior-full-stack-developer-7060005633?utm_source=api",
+   "posted": "2026-12-11T16:42:22.000Z",
+   "deadline": "2027-02-09T16:42:22.000Z",
+   "tags": [
+    "Full-Stack-Developer",
+    "Full-Stack-Engineer",
+    "Senior-Full-Stack-Development",
+    "Full-Stack-Developer-(React-Native)",
+    "Software-Developer",
+    "Full-Stack-Engineering",
+    "Full-Stack-Developer-React-Node.Js",
+    "Full-Stack-Developer-(JavaScript-Python)"
+   ],
+   "summary": "We are looking for a talented and experienced Senior Full Stack Developer to join our creative team and contribute to the development of cutting-edge solutions that align with our commitment to excellence. \n Requirements:\n 7+ years of experience as a Fullstack Developer with a focus on React, Redux, Node.js, and Nest.js.\n Strong proficiency in JavaScript/TypeScript.\n Experience with RESTful API design and implementation.\n Familiarity with database systems (e.g., MongoDB, MySQL).\n Solid understanding of front-end technologies, including HTML5, CSS3, and responsive design.\n Knowledge of version control systems (e.g., Git).\n Experience with code bundlers (e.g., Webpack) and package managers (e.",
+   "score": 84,
+   "matched": [
+    "SQL",
+    "MySQL",
+    "Python",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "HTML/CSS",
+    "Git"
+   ],
+   "missing": [
+    "typescript",
+    "mongodb"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-11T21:35:33.418Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/motu-novu-llc/jobs/php-developer-flex-time-global",
+   "source": "Himalayas",
+   "title": "PHP Developer (Flex-Time) (Remote/Global)",
+   "company": "Motu Novu LLC",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/motu-novu-llc/jobs/php-developer-flex-time-global?utm_source=api",
+   "posted": "2026-12-10T00:43:22.000Z",
+   "deadline": "2027-01-09T00:41:01.000Z",
+   "tags": [
+    "PHP-Developer",
+    "PHP-Full-Stack-Developer",
+    "PHP-Software-Engineer",
+    "Developer",
+    "Full-Stack-Developer-(PHP)"
+   ],
+   "summary": "Basics\n Type: Independent Contractor\n Schedule: Flex-Time (15-25 hours / week)\n Education: Bachelor Degree in Computer Science, or a similar field, or equivalent experience\n Experience: 1-3 years or More\n Location: Remote (Global)\n Motu Novu seeks to retain the services of a PHP Developer capable of writing beautiful, fast PHP server-side code, to contribute to the design, development, testing, deployment, maintenance, and support of applications used by the firm and/or its clients. The position is remote and available to residents of all Countries, except: Cuba, Iran, North Korea, Syria, and certain areas of Ukraine.\n What You Do\n Write clean, effective, fast, maintainable, PHP code.\n Contr",
+   "score": 77,
+   "matched": [
+    "PostgreSQL",
+    "MySQL",
+    "PHP",
+    "JavaScript",
+    "React",
+    "HTML/CSS",
+    "Git"
+   ],
+   "missing": [
+    "symfony"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/20four7va/jobs/i-cpt-0001-php-developer-wordpress",
+   "source": "Himalayas",
+   "title": "I-CPT-0001 PHP Developer (WordPress)",
+   "company": "20four7VA",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/20four7va/jobs/i-cpt-0001-php-developer-wordpress?utm_source=api",
+   "posted": "2026-12-03T11:02:52.000Z",
+   "deadline": "2027-02-01T11:02:52.000Z",
+   "tags": [
+    "PHP-Developer",
+    "WordPress-Developer",
+    "Web-Developer",
+    "Backend-Engineer"
+   ],
+   "summary": "IMPORTANT NOTE: If you have already passed the 20four7VA Recruitment Process after the Final Interview, or you have been hired by a 20four7VA Client before, make sure that you are applying via the 20four7VA Team Portal, for faster processing of your application. You will be logging in using your 20four7VA email address. If you have just logged in to the Team Portal, please continue reviewing the Job Description below. If you have just logged in to the Team Portal, please continue reviewing the Job Description below. \n You don't need to type all the information in the application form; upload your resume first and see the magic!\nIf you are interested in the job, click APPLY TO POSITION.\n ****",
+   "score": 77,
+   "matched": [
+    "SQL",
+    "MySQL",
+    "PHP",
+    "Laravel",
+    "JavaScript",
+    "HTML/CSS"
+   ],
+   "missing": [
+    "wordpress"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-04T05:39:29.059Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/lifted-an-upwork-company/jobs/147012-senior-software-engineer-java-and-full-stack-platform-migrations",
+   "source": "Himalayas",
+   "title": "#147012 - Senior Software Engineer - Java and Full Stack (Platform Migrations)",
+   "company": "Lifted (an Upwork Company)",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/147012-senior-software-engineer-java-and-full-stack-platform-migrations?utm_source=api",
+   "posted": "2026-12-19T12:42:52.000Z",
+   "deadline": "2027-02-17T12:42:51.000Z",
+   "tags": [
+    "Software-Engineer",
+    "Java-Software-Engineer",
+    "Backend-Engineer",
+    "Full-Stack-Engineer",
+    "Platform-Migration-Engineer"
+   ],
+   "summary": "This contract Senior Software Engineer role joins an established five-person engineering team delivering high-priority platform simplification initiatives. The engineer takes on tasks that block large projects, most often production migrations, and at times embeds on another team to complete core project tasks. The work is very hands-on, mainly Java backend development with occasional front-end work.\n Enterprise experience strongly preferred.\n Key Responsibilities\n Execute tasks that block large projects, most often migrations, and embed on another team when needed to complete core project tasks.\n Complete and roll out assigned tasks for the active project.\n Deliver tested, production-ready ",
+   "score": 75,
+   "matched": [
+    "SQL",
+    "PostgreSQL",
+    "MySQL",
+    "Java",
+    "REST APIs",
+    "React",
+    "Git",
+    "Docker"
+   ],
+   "missing": [
+    "typescript",
+    "angular",
+    "vue",
+    "aws",
+    "kubernetes",
+    "terraform",
+    "graphql",
+    "kafka",
+    "mongodb",
+    "spring",
+    "ci/cd"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-19T19:03:00.007Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/idelsoft/jobs/full-stack-developer-ux-europe",
+   "source": "Himalayas",
+   "title": "Full Stack Developer - UX (Europe)",
+   "company": "iDelsoft",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/idelsoft/jobs/full-stack-developer-ux-europe?utm_source=api",
+   "posted": "2026-12-10T00:27:50.000Z",
+   "deadline": "2027-02-08T00:27:50.000Z",
+   "tags": [
+    "Full-Stack-Developer",
+    "Front-End-Developer",
+    "UX-Engineer",
+    "React-Developer",
+    "JavaScript-Developer",
+    "Senior-Full-Stack-Development",
+    "Full-Stack-Developer-React-Node.Js",
+    "Frontend-Full-Stack-Engineer"
+   ],
+   "summary": "You'll own the UX and much of the application logic for a highly interactive, spreadsheet-style table. Your north star is speed, polish, and correctness the experience should feel as smooth as the best modern tools (Notion, Google Sheets, Clay).\n What you'll do\n Build a virtualized, configurable table that performs smoothly at scale (50k100k+ rows) with features like resize/reorder, hide/show, freeze, multi-select, bulk edit, and inline validation.\n Deliver a rich filter and sort experience: multi-field, AND/OR groups, saved views, quick search, and faceting powered by a search backend.\n Implement inline editing with optimistic updates, conflict resolution, and resilient fallbacks (e.g., ret",
+   "score": 72,
+   "matched": [
+    "T-SQL",
+    "PostgreSQL",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Node.js"
+   ],
+   "missing": [
+    "elasticsearch"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-10T05:36:46.992Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/alter-solutions/jobs/senior-net-developer-sp",
+   "source": "Himalayas",
+   "title": "Senior .Net Developer (SP)",
+   "company": "Alter Solutions",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/alter-solutions/jobs/senior-net-developer-sp?utm_source=api",
+   "posted": "2026-11-28T00:40:40.000Z",
+   "deadline": "2027-01-20T18:09:10.000Z",
+   "tags": [
+    ".NET-Development",
+    "Backend-Development",
+    "Software-Engineer",
+    "Cloud-Computing",
+    "API-Development",
+    "Senior-C#-Developer",
+    "Senior-C#-.NET-Software-Engineer",
+    "Senior-.NET-Full-Stack-Developer"
+   ],
+   "summary": "We are looking for a skilled (Senior) Backend Engineer to join one of our cross-functional product teams. The role requires a high level of technical expertise, excellent communication skills, and a proactive, collaborative mindset. This position is embedded in ongoing client projects and will be closely integrated into our ways of working.\n 3+ years of professional experience in software development at a senior level.\n German proficiency at minimum B2.\n English proficiency at minimum B2.\n Strong experience with .NET / .NET Core. \n Proficiency in C#. \n Hands-on experience with Entity Framework. \n Experience building and integrating REST APIs. \n Knowledge of PowerShell. \n Solid understanding ",
+   "score": 70,
+   "matched": [
+    "C#",
+    ".NET",
+    "SQL",
+    "REST APIs",
+    "Docker"
+   ],
+   "missing": [
+    "angular",
+    "azure",
+    "rabbitmq",
+    "elasticsearch",
+    "azure devops"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/full-stack-angular-node-js-852729079",
+   "source": "Himalayas",
+   "title": "Full stack (Angular + Node.js)",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/full-stack-angular-node-js-852729079?utm_source=api",
+   "posted": "2026-12-11T16:42:10.000Z",
+   "deadline": "2027-02-09T16:42:10.000Z",
+   "tags": [
+    "Full-Stack-Developer",
+    "Full-Stack-Engineer",
+    "Web-Developer",
+    "Software-Developer",
+    "NodeJS-Developer",
+    "Angular-Full-Stack-Developer",
+    "Node.Js-Full-Stack-Developer",
+    "Fullstack-Development"
+   ],
+   "summary": "Hivex is seeking an experienced Full Stack Developer with expertise in Node.js and Angular to help design, develop, and maintain web applications. The ideal candidate will have a strong background in both front-end and back-end development, with a proven track record of delivering high-quality software solutions.\n Requirements: \n 5+ years of professional experience as a Full Stack Developer\n Proficient in Node.js for server-side development\n Expertise in Angular, including components, services, and state management\n Strong knowledge of relational databases (MySQL, PostgreSQL) and/or NoSQL databases (MongoDB)\n Experience designing and consuming RESTful APIs\n Proficient with Git and version co",
+   "score": 69,
+   "matched": [
+    "PostgreSQL",
+    "MySQL",
+    "REST APIs",
+    "JavaScript",
+    "Node.js",
+    "Git"
+   ],
+   "missing": [
+    "angular",
+    "mongodb"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-11T21:35:33.418Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/motu-novu-llc/jobs/front-end-developer-flex-time-global",
+   "source": "Himalayas",
+   "title": "Front-End Developer (Flex-Time) (Remote/Global)",
+   "company": "Motu Novu LLC",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/motu-novu-llc/jobs/front-end-developer-flex-time-global?utm_source=api",
+   "posted": "2026-12-10T00:43:07.000Z",
+   "deadline": "2027-01-09T00:41:05.000Z",
+   "tags": [
+    "Front-End-Developer",
+    "UI-Frontend-Developer",
+    "Frontend-React-Developer",
+    "Frontend-Developer-(TypeScript-NextJS)",
+    "Frontend-Developer-(React)"
+   ],
+   "summary": "Basics\n Type: Independent Contractor\n Schedule: Flex-Time (15-25 hours / week)\n Education: Bachelor Degree in Computer Science, or a similar field, or equivalent experience\n Experience: 3+ Years\n Location: Remote\n Motu Novu seeks to retain the services of a motivated Front-End Developer to work with React to build modern, responsive user interfaces for custom applications built with back-end PHP and Symfony.\n What You Do\n Develop and maintain React-based user interfaces.\n Collaborate with senior developers on full-stack features.\n Write clean, maintainable code following team standards.\n Participate in code reviews and learn from feedback.\n Assist with API integration and basic back-end task",
+   "score": 69,
+   "matched": [
+    "PHP",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "HTML/CSS",
+    "Git",
+    "Next.js"
+   ],
+   "missing": [
+    "typescript",
+    "symfony"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/full-stack-python-react-developer-880151218",
+   "source": "Himalayas",
+   "title": "Full Stack (Python & React) Developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/full-stack-python-react-developer-880151218?utm_source=api",
+   "posted": "2026-12-06T17:02:18.000Z",
+   "deadline": "2027-02-04T17:02:18.000Z",
+   "tags": [
+    "Full-Stack-Developer-(JavaScript-Python)",
+    "Full-Stack-Python-Developer",
+    "Python-Fullstack-Engineer",
+    "Full-Stack-Python-Development",
+    "Full-Stack-Developer",
+    "Python-Developer",
+    "React-Developer",
+    "Backend-Engineer"
+   ],
+   "summary": "We are looking for a talented and experienced Full Stack (Python & React) Developer to join our creative team and contribute to the development of cutting-edge solutions that align with our commitment to excellence.\n Requirements:\n ﻿﻿﻿4+ years of experience in software development, preferably as a full-stack developer using Python and open-source relational databases like PostgreSQL\n Experience with JavaScript and frameworks like React\n Experience with Agile Scrum development methodologies.\n Experience with AWS cloud platform is highly preferred.\n Familiarity with ORM libraries like SQLAlchemy, Django\n Extensive hands-on experience with front-end technologies, such as HTML5, and CSS\n Strong ",
+   "score": 69,
+   "matched": [
+    "PostgreSQL",
+    "Python",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "HTML/CSS",
+    "Git"
+   ],
+   "missing": [
+    "aws",
+    "django"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-06T22:19:23.691Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/we-are-tims/jobs/fullstack-engineer-ai-product",
+   "source": "Himalayas",
+   "title": "Fullstack Engineer (AI Product)",
+   "company": "We are Tims",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/we-are-tims/jobs/fullstack-engineer-ai-product?utm_source=api",
+   "posted": "2026-11-28T23:27:24.000Z",
+   "deadline": "2027-01-27T23:27:23.000Z",
+   "tags": [
+    "Full-Stack-Engineering",
+    "AI-Engineering",
+    "Backend-Development",
+    "Frontend-Development",
+    "Product-Engineering"
+   ],
+   "summary": "Full-Stack Engineer (AI Product).\n Estamos construyendo una plataforma impulsada por IA diseñada para automatizar y agilizar tareas operativas críticas en el sector inmobiliario: desde la gestión de leads hasta la documentación y coordinación de equipos. No buscamos crear un simple asistente, sino una plataforma robusta que mejore la eficiencia operativa mediante workflows de IA y sistemas backend sólidos.\n El Rol: Es una posición de ingeniería de producto puramente \"hands-on\". Trabajarás de cerca con el fundador para transformar la visión del producto en funcionalidades reales, moviéndote con agilidad entre el frontend y el backend.\n Responsabilidades:\n IA & Automatización: Desarrollar la l",
+   "score": 69,
+   "matched": [
+    "PostgreSQL",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "HTML/CSS",
+    "Next.js",
+    "Tailwind"
+   ],
+   "missing": [
+    "typescript",
+    "fastapi"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-03T17:08:35.550Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/leads-icon/jobs/senior-backend-engineer-laravel",
+   "source": "Himalayas",
+   "title": "Senior Backend Engineer (Laravel) - Bilingual English/Spanish",
+   "company": "Leads Icon",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/leads-icon/jobs/senior-backend-engineer-laravel?utm_source=api",
+   "posted": "2026-12-24T21:38:09.000Z",
+   "deadline": "2027-01-22T14:43:45.000Z",
+   "tags": [
+    "Laravel-Developer",
+    "Backend-Engineering",
+    "Backend-Development",
+    "PHP-Engineer",
+    "Backend-Engineer",
+    "Developer",
+    "PHP-Developer",
+    "Software-Engineer"
+   ],
+   "summary": "Must be bilingual: fluent English and Spanish are required. Full-time, with the option to start part-time. Remote, open worldwide.\n Leads Icon is hiring for a sister company's sales platform, built for insurance agencies. Agencies use it to work a live call queue, dial through a built-in power dialer, record and transcribe calls, text leads, and track policies and commissions. Our group's own agency uses it every day, and we are now opening it to other agencies across North America.\n We are looking for our first Senior Backend Engineer / Tech Lead. You will be the second technical voice after the CTO, set the standard for what gets merged, and co-lead the rebuild of our platform (V2), which ",
+   "score": 67,
+   "matched": [
+    "MySQL",
+    "PHP",
+    "Laravel",
+    "JavaScript",
+    "Git"
+   ],
+   "missing": [
+    "vue"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-25T20:28:31.359Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/senior-ai-python-developer-584900448",
+   "source": "Himalayas",
+   "title": "Senior AI Python Developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/senior-ai-python-developer-584900448?utm_source=api",
+   "posted": "2026-12-11T16:42:11.000Z",
+   "deadline": "2027-02-09T16:42:11.000Z",
+   "tags": [
+    "Python-Developer",
+    "AI-Developer",
+    "Software-Developer",
+    "Backend-Engineer",
+    "AI-Python-Developer",
+    "AI-ML-Developer",
+    "Python-Developer-AI-ML"
+   ],
+   "summary": "We are looking for a talented and experienced Senior AI Python Developer to join our creative team and contribute to the development of cutting-edge solutions that align with our commitment to excellence.\n ﻿Requirements:\n ﻿﻿5+ years of commercial experience as a Python Developer\n ﻿﻿Experience with ﻿Fast API, LangChain, Pydantic, Data Pipelines, LangServe\n Experience with database systems such as MySQL, PostgreSQL, or MongoDB\n Knowledge of version control systems (e.g., Git).\n Strong understanding of software development principles and best practices\n Advanced English level\n Excellent problem-solving and communication skills.\n Ability to work both independently and collaboratively in a team e",
+   "score": 67,
+   "matched": [
+    "SQL",
+    "PostgreSQL",
+    "MySQL",
+    "Python",
+    "Git"
+   ],
+   "missing": [
+    "mongodb"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-11T21:35:33.418Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/energi/jobs/full-stack-developer",
+   "source": "Himalayas",
+   "title": "Full Stack Developer",
+   "company": "Energi",
+   "location": "204 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/energi/jobs/full-stack-developer?utm_source=api",
+   "posted": "2026-12-09T16:52:24.000Z",
+   "deadline": "2027-02-07T16:52:24.000Z",
+   "tags": [
+    "Full-Stack-Developer",
+    "Front-End-Developer",
+    "Web-Developer",
+    "Blockchain-Developer",
+    "Full-Stack-Software-Developer",
+    "Full-Stack-Web-Developer",
+    "Full-Stack-Engineer",
+    "Fullstack-Development"
+   ],
+   "summary": "Position: Full Stack Developer (Front & Back End Developer) \n Company: Energi Core Ltd.\n Total Hours: 20/week\n Pay: $20/Hour (50 ETH- 50 NRG locked for 18 months) \n Energi (NRG) is a next-generation Proof of Stake (PoS) cryptocurrency, combining\n Ethereum-compatible smart contracts with on-chain governance, a self-funding treasury,\n and a layer 2 masternode network, enabling powerful DeFi applications.\n We are a fully remote company with no fixed headquarters. The team is spread throughout\n the Americas, Europe, Africa, Asia, and Oceania. With more than 20 contributors, the team\n forms a well-linked network across a variety of locations, lifestyles, and backgrounds.\n Energi 's culture is dri",
+   "score": 66,
+   "matched": [
+    "SQL",
+    "MySQL",
+    "PHP",
+    "Python",
+    "JavaScript",
+    "React"
+   ],
+   "missing": [
+    "golang",
+    "mongodb",
+    "oracle"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/strikeusa/jobs/software-engineer-backend",
+   "source": "Himalayas",
+   "title": "Software Engineer, Backend",
+   "company": "Strike",
+   "location": "150 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/strikeusa/jobs/software-engineer-backend?utm_source=api",
+   "posted": "2026-12-18T21:24:03.000Z",
+   "deadline": "2027-02-16T19:24:33.000Z",
+   "tags": [
+    "Backend-Engineer",
+    "Software-Engineer",
+    ".NET-Developer",
+    "FinTech-Engineer",
+    "API-Developer"
+   ],
+   "summary": "Better Money\n Strike is the Bitcoin company. With Strike , you can buy and sell bitcoin, pay bills, and borrow against your holdings. From individuals to businesses, Strike is purpose-built for every step of the Bitcoin journey. Available in more than 100 countries — including the U.S., Europe, Latin America, and Africa — Strike is building a better financial system powered by Bitcoin. Bitcoin is better money. Strike is how you use it.\n Role\n Strike is looking for developers who have experience in building robust, scalable and secure systems. You will be joining one of top engineering teams in the Bitcoin and fintech space focused on building the Backend orchestrating Strike ’s high-scale, n",
+   "score": 65,
+   "matched": [
+    "C#",
+    ".NET",
+    "Testes"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/wordpress-developer-8192708368",
+   "source": "Himalayas",
+   "title": "WordPress developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/wordpress-developer-8192708368?utm_source=api",
+   "posted": "2026-12-11T16:42:10.000Z",
+   "deadline": "2027-02-09T16:42:10.000Z",
+   "tags": [
+    "WordPress-Developer",
+    "Front-End-Developer",
+    "Web-Developer",
+    "PHP-Developer",
+    "CMS-Developer",
+    "WordPress-Development",
+    "Freelance-WordPress-Developer",
+    "WordPress-Specialist"
+   ],
+   "summary": "We are looking for a talented and experienced Wordpress developer to join our creative team and contribute to the development of cutting-edge solutions that align with our commitment to excellence. \n ﻿ Requirements: \n ﻿﻿3+ years of ﻿experience in WordPress development and optimization.\n In-depth knowledge of WordPress, ﻿Sass, Post Css, Webpack, Rest API, Javascript, HTML, CSS.\n Experience with ﻿Modern UI/UX Front-end﻿\n Experience with optimization of page load and WordPress plugins development \n Experience with ﻿custom api for Wordpress and ﻿css animations\n Strong understanding of website performance, security, and SEO best practices.\n Familiarity with Bem, atomic design or any other front-e",
+   "score": 64,
+   "matched": [
+    "PHP",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "HTML/CSS",
+    "Suporte"
+   ],
+   "missing": [
+    "typescript",
+    "wordpress"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-11T21:35:33.418Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/backend-developer-nestjs-8881375120",
+   "source": "Himalayas",
+   "title": "Backend Developer (NestJS)",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/backend-developer-nestjs-8881375120?utm_source=api",
+   "posted": "2026-11-26T16:49:27.000Z",
+   "deadline": "2027-01-25T16:49:27.000Z",
+   "tags": [
+    "Backend-Engineer",
+    "NestJS-Developer",
+    "NodeJS-Developer",
+    "Typescript-Developer",
+    "Backend-JavaScript-Developer",
+    "Backend-API-Developer",
+    "Backend-Web-Developer"
+   ],
+   "summary": "We are looking for a talented and Backend Developer (NestJS) to join our creative team and contribute to the development of cutting-edge solutions that align with our commitment to excellence. The main thing you need to know about our work - your skills will be raised in our team. We need developers who value growth.\n Requirements:\n 1+ years of experience with NestJS.\n Strong proficiency in JavaScript/TypeScript.\n Experience with RabbitMQ\n Familiarity with database systems (e.g., Postgres, MySQL)\n Excellent problem-solving and communication skills.\n Ability to work both independently and collaboratively in a team environment.\n What we offer:\n Opportunities for professional growth and develop",
+   "score": 64,
+   "matched": [
+    "SQL",
+    "PostgreSQL",
+    "MySQL",
+    "JavaScript",
+    "Node.js"
+   ],
+   "missing": [
+    "typescript",
+    "rabbitmq"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-26T23:39:57.877Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/the-agile-monkeys/jobs/senior-fullstack-engineer-with-react-team-lead",
+   "source": "Himalayas",
+   "title": "Senior Fullstack Engineer with React & Team Lead",
+   "company": "The Agile Monkeys",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/the-agile-monkeys/jobs/senior-fullstack-engineer-with-react-team-lead?utm_source=api",
+   "posted": "2026-12-11T19:30:59.000Z",
+   "deadline": "2027-01-10T10:28:55.000Z",
+   "tags": [
+    "React-Developer",
+    "Full-Stack-Developer",
+    "Front-End-Developer",
+    "Engineering-Team-Lead",
+    "Software-Engineer",
+    "Senior-Full-Stack-Engineer-(React-Node.Js)",
+    "Full-Stack-Engineer",
+    "Full-Stack-Developer-React-Node.Js"
+   ],
+   "summary": "About The Agile Monkeys \n The Agile Monkeys is a software boutique with over 75 people and we keep growing.We do two things:\n We create products: We are a very creative team that is constantly pursuing new ideas and projects we love. Now we are focused on building products related to search and AI. We take great joy in tackling the challenges of AI associated with scalability and information retrieval.\n We deliver bespoke consulting solutions to leading enterprises , driving strategic transformation, operational excellence, and sustainable growth\n About the position:\n The project: You will be working with one of the most renowned entities in the insurance field. You’ll have the opportunity t",
+   "score": 63,
+   "matched": [
+    "PostgreSQL",
+    "Java",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "HTML/CSS",
+    "Git",
+    "Docker"
+   ],
+   "missing": [
+    "typescript",
+    "azure",
+    "kubernetes",
+    "spring"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-03T17:08:35.550Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/tibco-spotfire-developer-7419430066",
+   "source": "Himalayas",
+   "title": "Tibco/Spotfire Developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/tibco-spotfire-developer-7419430066?utm_source=api",
+   "posted": "2026-12-11T16:42:27.000Z",
+   "deadline": "2027-02-09T16:42:27.000Z",
+   "tags": [
+    "TIBCO-Spotfire-Developer",
+    "BI-Developer",
+    "Business-Intelligence-Developer",
+    "Analytics-Developer",
+    "Data-Analyst",
+    "TIBCO-Spotfire",
+    "TIBCO-Developer"
+   ],
+   "summary": "We are currently seeking a highly skilled and motivated Senior Tibco/Spotfire Developer to join our innovative team. This individual will play a crucial role in designing and implementing advanced analytics and BI solutions that meet our high standards of excellence. \n Requirements:\n 10+ years of commercial experience in Tibco/Spotfire development and architecture.\n Proficient in developing and optimizing Tibco/Spotfire analytical models and dashboards.\n Experience with Tibco/Spotfire's IronPython scripting, data connections, and API integrations.\n Strong understanding of data modeling, SQL, and experience with relational databases such as Oracle, SQL Server, or MySQL.\n Knowledge of addition",
+   "score": 62,
+   "matched": [
+    "SQL Server",
+    "SQL",
+    "MySQL"
+   ],
+   "missing": [
+    "oracle"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-11T21:35:33.418Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/shopify-developer-8397197847",
+   "source": "Himalayas",
+   "title": "Shopify Developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/shopify-developer-8397197847?utm_source=api",
+   "posted": "2026-12-11T16:42:18.000Z",
+   "deadline": "2027-02-09T16:42:18.000Z",
+   "tags": [
+    "Shopify-Developer",
+    "E-Commerce-Developer",
+    "Front-End-Developer",
+    "Web-Developer",
+    "Shopify-Development",
+    "Shopify-Frontend-Developer",
+    "Shopify-Theme-Developer",
+    "Shopify-Full-Stack-Developer"
+   ],
+   "summary": "We are looking for a talented and experienced Shopify Developer to join our innovative team and help develop cutting-edge mobile solutions that align with our commitment to excellence.\n Requirements:\n 2+ years of Shopify development, including Liquid theme customization and custom apps.\n Strong skills in Shopifys Polaris UI, Tailwinds CSS, Dawn Theme, etc.\n Knowledge of SEO best practices for e-commerce.\n Well-knowledge of the Shopify ecosystem and functionality\n Solid understanding of web technologies\n Familiarity with version control systems such as Git\n Ability to translate requirements and mockups into fully functioning websites using HTML/CSS/JS/Liquid\n Strong problem-solving skills and",
+   "score": 62,
+   "matched": [
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "HTML/CSS",
+    "Git",
+    "Next.js"
+   ],
+   "missing": [
+    "graphql"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-11T21:35:33.418Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/java-developer-3565059066",
+   "source": "Himalayas",
+   "title": "Java developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/java-developer-3565059066?utm_source=api",
+   "posted": "2026-12-10T16:42:55.000Z",
+   "deadline": "2027-02-08T16:42:55.000Z",
+   "tags": [
+    "Java-Developer",
+    "Software-Developer",
+    "Backend-Engineer",
+    "Java-Application-Developer",
+    "Java-Programmer",
+    "Java-Development",
+    "Java-Based-Application-Developer",
+    "Java-Software-Engineer"
+   ],
+   "summary": "We are looking for a talented and experienced Java Developer to join our innovative team and contribute to the development and enhancement of our cutting-edge software solutions.\n Requirements:\n 5+ years of experience with Java development.\n Strong understanding of Java frameworks and libraries.\n Experience with Spring and Hibernate.\n Proficiency in RESTful API design and implementation.\n Familiarity with front-end technologies such as HTML, CSS, and JavaScript is an advantage.\n Experience with database management, particularly SQL and NoSQL databases.\n Solid understanding of object-oriented programming principles and design patterns.\n Ability to write clean, maintainable, and efficient code",
+   "score": 62,
+   "matched": [
+    "SQL",
+    "Java",
+    "REST APIs",
+    "JavaScript",
+    "HTML/CSS"
+   ],
+   "missing": [
+    "spring"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-10T20:27:03.696Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/yallaplay/jobs/mobile-game-developer-2961947407",
+   "source": "Himalayas",
+   "title": "Mobile Game Developer",
+   "company": "YallaPlay",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/yallaplay/jobs/mobile-game-developer-2961947407?utm_source=api",
+   "posted": "2026-12-01T06:34:51.000Z",
+   "deadline": "2027-01-30T06:34:51.000Z",
+   "tags": [
+    "Mobile-Game-Developer",
+    "Unity-Developer",
+    "Game-Developer",
+    "Gameplay-Programmer",
+    "Software-Engineer"
+   ],
+   "summary": "Who We Are\n At YallaPlay , We are a rapidly growing startup mobile gaming studio on a mission to bring people together through play, we create exciting mobile games that bring joy to millions of players worldwide. Founded in Austin, Texas, we’ve since expanded to Brazil and the UAE, growing our diverse and talented team of creators. We pride ourselves on a fun and collaborative work environment, with a remote-friendly culture and a dedication to producing high-quality, engaging games. Our current titles, including “Spades Masters” (iOS/Android), have been enjoyed by millions of players globally. \n Our passion lies in reinventing card games infusing them with fresh mechanics, beautiful design",
+   "score": 62,
+   "matched": [
+    "C#",
+    "REST APIs",
+    "Git",
+    "Redes"
+   ],
+   "missing": [
+    "ci/cd"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-01T23:20:32.223Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/python-developer-1783009587",
+   "source": "Himalayas",
+   "title": "Python developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/python-developer-1783009587?utm_source=api",
+   "posted": "2026-12-02T16:50:18.000Z",
+   "deadline": "2027-01-31T16:50:18.000Z",
+   "tags": [
+    "Python-Developer",
+    "Backend-Engineer",
+    "Software-Developer",
+    "Software-Engineer",
+    "Web-Developer",
+    "Python-Development",
+    "Python-Django-Developer",
+    "AI-Python-Developer"
+   ],
+   "summary": "We are looking for a talented and experienced Python Developer to join our creative team and contribute to the development of cutting-edge solutions that align with our commitment to excellence. \n ﻿ Requirements: \n ﻿﻿3+ years of commercial experience as a Python Developer\n ﻿﻿Experience with at least one of the relevant frameworks (Django, Flask, etc.)\n Experience with database systems such as MySQL, PostgreSQL, or MongoDB\n Knowledge of version control systems (e.g., Git).\n Strong understanding of software development principles and best practices\n Advanced English level\n Excellent problem-solving and communication skills.\n Ability to work both independently and collaboratively in a team envi",
+   "score": 61,
+   "matched": [
+    "SQL",
+    "PostgreSQL",
+    "MySQL",
+    "Python",
+    "Git"
+   ],
+   "missing": [
+    "mongodb",
+    "django",
+    "flask"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-03T04:28:55.156Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/software-developer-8770232741",
+   "source": "Himalayas",
+   "title": "Software Developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/software-developer-8770232741?utm_source=api",
+   "posted": "2026-12-11T16:42:22.000Z",
+   "deadline": "2027-02-09T16:42:22.000Z",
+   "tags": [
+    "Software-Developer",
+    "Software-Engineer",
+    "PHP-Developer",
+    "JavaScript-Developer",
+    "Software-Engineer-Developer",
+    "Software-Application-Developer",
+    "Software-Applications-Developer",
+    "Software-Development"
+   ],
+   "summary": "We are looking for a talented and experienced Software Developer to join our innovative team and contribute to a series of microprojects in a dynamic and remote environment.\n Requirements:\n Proven experience as a Software Developer.\n Proficiency in PHP and JavaScript.\n Experience with Bash scripting.\n Strong knowledge of SQL.\n Experience working remotely, preferably with virtual machines.\n Ability to write clean, maintainable, and efficient code.\n Excellent problem-solving skills and attention to detail.\n Strong communication skills and the ability to work collaboratively in a team environment.\n English proficiency at a B2 level or higher.\n Preferred Qualifications:\n Experience with version ",
+   "score": 60,
+   "matched": [
+    "SQL",
+    "PHP",
+    "JavaScript",
+    "Git"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-11T21:35:33.418Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr",
+   "source": "Himalayas",
+   "title": "Full Stack Engineer - Fully Remote | Upto $130/hr",
+   "company": "Mercor",
+   "location": "107 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr?utm_source=api",
+   "posted": "2026-12-05T23:27:12.000Z",
+   "deadline": "2027-02-03T23:27:12.000Z",
+   "tags": [
+    "Full-Stack-Engineer",
+    "Full-Stack-Developer",
+    "Software-Engineer",
+    "Python-Developer",
+    "Full-Stack-Web-Developer",
+    "Senior-Full-Stack-Engineer-(React-Node.Js)"
+   ],
+   "summary": "About the job\n Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey .\n Position: Senior Software Engineer Expert\n Type: Contract \n Compensation: $80–$130/hour \n Location: Remote \n Role Responsibilities\n Design, develop, and maintain full-stack applications using Python .\n Build and integrate APIs and MCP-based systems .\n Collaborate closely with engineering and product teams to enhance system scalability.\n Write clean, scalable, and production-ready code for robust application performance.\n Troubleshoot, optimize, and",
+   "score": 60,
+   "matched": [
+    "Python",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Node.js"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-06T14:05:23.445Z"
+  },
+  {
+   "id": "re-2091165",
+   "source": "Remotive",
+   "title": "Full-Stack Developer",
+   "company": "Fluence International, Inc.",
+   "location": "Worldwide",
+   "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+   "posted": "2026-11-29T18:56:57.000Z",
+   "deadline": null,
+   "tags": [
+    "admin",
+    "api",
+    "AWS",
+    "backend",
+    "cloud",
+    "docker",
+    "frontend",
+    "fullstack",
+    "javascript",
+    "react"
+   ],
+   "summary": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones. \n What you’ll do \n Build and maintain full-stack web applications using React and Next.js . \n Architect reliable, performant backends and APIs; familiarity with AWS (Lambda, ECS/Fargate, API Gateway, RDS/DynamoDB, S3, CloudFront, Cognito, etc.) is important. AWS Bedrock and AWS CloudTrail experie",
+   "score": 59,
+   "matched": [
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Git",
+    "Docker",
+    "Next.js"
+   ],
+   "missing": [
+    "typescript",
+    "aws"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-01T23:20:32.223Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/spotter-labs/jobs/remote-backend-django-engineer-ai-algorithmic-systems-6993091807",
+   "source": "Himalayas",
+   "title": "Remote Backend Django Engineer – AI & Algorithmic Systems",
+   "company": "Spotter Labs",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/spotter-labs/jobs/remote-backend-django-engineer-ai-algorithmic-systems-6993091807?utm_source=api",
+   "posted": "2026-12-03T01:22:54.000Z",
+   "deadline": "2027-01-01T19:56:22.000Z",
+   "tags": [
+    "Python-Backend-Engineer",
+    "Backend-AI-Engineer",
+    "AI-Backend-Engineer",
+    "Python-Backend-Developer",
+    "Backend-Developer-(Artificial-Intelligence)",
+    "Backend-Engineer",
+    "Python-Developer",
+    "AI-Developer"
+   ],
+   "summary": "We’re a remote, product-focused startup building AI- and algorithm-driven systems, and we’re looking for a strong Backend Django Engineer who loves clean data models, well-designed APIs, and clever algorithms.\nYou’ll own core backend features end-to-end: from modeling the data to implementing the logic and exposing it through fast, reliable services that ship to users quickly, working with a small distributed team across several countries.\n What You’ll Do\n Design and implement backend services and APIs using Python + Django (and DRF or similar).\n Model and evolve our domain in the database with clean, well-structured schema s and relationships.\n Implement algorithmic/AI logic in the backend ",
+   "score": 58,
+   "matched": [
+    "SQL",
+    "PostgreSQL",
+    "Python",
+    "REST APIs",
+    "Docker"
+   ],
+   "missing": [
+    "gcp",
+    "kubernetes",
+    "redis",
+    "django"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-03T17:08:35.550Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/full-stack-developer-angular-django-1050171861",
+   "source": "Himalayas",
+   "title": "Full-Stack Developer (Angular/Django)",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/full-stack-developer-angular-django-1050171861?utm_source=api",
+   "posted": "2026-12-16T21:36:40.000Z",
+   "deadline": "2027-02-14T21:36:40.000Z",
+   "tags": [
+    "Full-Stack-Developer",
+    "Full-Stack-Engineer",
+    "Software-Developer",
+    "Angular-Developer",
+    "Django-Developer",
+    "Full-Stack-Developer-(JavaScript-Python)",
+    "Angular-Full-Stack-Developer",
+    "Full-Stack-Python-Developer"
+   ],
+   "summary": "We are looking for a talented and experienced Full Stack (Angular/Django) Developer to join our creative team and contribute to the development of cutting-edge solutions that align with our commitment to excellence.\n Requirements:\n 4+ years of experience in software development, preferably as a full-stack developer using Angular and Django\n Knowledge of PostgreSQL\n Proficiency in TypeScript, JavaScript, and Python\n Experience with SQL development\n Familiarity with GitLab CI for continuous integration\n Understanding of Okta SSO integration\n Advanced English level\n Responsibilities:\n Upgrade and stabilize the current application to Angular\n Enhance the Django middleware and object model\n Imple",
+   "score": 56,
+   "matched": [
+    "SQL",
+    "PostgreSQL",
+    "Python",
+    "JavaScript",
+    "Git"
+   ],
+   "missing": [
+    "typescript",
+    "angular",
+    "django"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-10T20:27:03.696Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/senior-frontend-developer-1838479912",
+   "source": "Himalayas",
+   "title": "Senior Frontend developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/senior-frontend-developer-1838479912?utm_source=api",
+   "posted": "2026-12-09T16:51:50.000Z",
+   "deadline": "2027-02-07T16:51:50.000Z",
+   "tags": [
+    "Front-End-Developer-(Vue.Js)",
+    "Front-End-Developer",
+    "Frontend-Engineer",
+    "UI-Developer",
+    "Web-Developer",
+    "React-Developer",
+    "Front-End-Software-Engineer",
+    "Frontend-Engineer-(Angular)"
+   ],
+   "summary": "We're seeking a skilled and innovative Frontend Developer to join our dynamic team and play a key role in crafting state-of-the-art solutions. In this long-term project, youll focus on building a sophisticated marketing platform, with a primary emphasis on frontend development (90%) and a complementary backend contribution (10%) . If you're passionate about delivering high-quality user experiences and want to work on a project that pushes creative boundaries, wed love to hear from you!\n Requirements:\n 5+ years of experience as a Frontend Developer with a focus on React.js\n Strong proficiency in JavaScript/TypeScript.\n Experience with state management libraries such as Redux \n Solid understan",
+   "score": 56,
+   "matched": [
+    "PostgreSQL",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "HTML/CSS",
+    "Git"
+   ],
+   "missing": [
+    "typescript",
+    "angular",
+    "vue"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-14T21:50:55.073Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367",
+   "source": "Himalayas",
+   "title": "Full Stack Developer",
+   "company": "micro1",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api",
+   "posted": "2026-12-22T05:20:14.000Z",
+   "deadline": "2027-02-20T05:20:14.000Z",
+   "tags": [
+    "Full-Stack-Developer",
+    "Full-Stack-Software-Developer",
+    "Full-Stack-Web-Developer",
+    "Full-Stack-Engineer",
+    "Fullstack-Development",
+    "Full-Stack-JavaScript-Developer",
+    "Full-Stack",
+    "Full-Stack-Web-Development"
+   ],
+   "summary": "Job Title: Full Stack Developer\n Job Type: Contractor\n Location: Remote\n micro1 is engaging skilled Full Stack Developers to support a customer's innovative AI research project. In this role, you'll apply your end-to-end development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input.\n This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training experience is not required.\n Scope of Work\n Apply full-stack development expertise to AI research and evaluation tasks.\n Eva",
+   "score": 55,
+   "matched": [
+    "Java",
+    "Python",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Microsoft 365"
+   ],
+   "missing": [
+    "typescript",
+    "angular",
+    "vue",
+    "django",
+    "flask",
+    "spring"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-22T12:19:56.936Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/database-administrator",
+   "source": "Himalayas",
+   "title": "DataBase Administrator",
+   "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/database-administrator?utm_source=api",
+   "posted": "2026-12-19T19:31:20.000Z",
+   "deadline": "2027-01-17T08:35:30.000Z",
+   "tags": [
+    "Database-Administrator",
+    "DBA",
+    "Database-Engineer",
+    "Cloud-Database-Administrator",
+    "PostgreSQL-Administrator",
+    "SQL-Database-Administrator",
+    "Database-Application-Administrator",
+    "Database-Administration-(DBA)"
+   ],
+   "summary": "Cloud Services Team:\n We are looking for a skilled Database Administrator with proven experience in designing, implementing, and managing large-scale, high-performance database systems. In this role, you will be responsible for ensuring the reliability, scalability, and security of mission-critical databases across multiple technologies and environments.\n Challenges that await you: \n Architect and optimize database infrastructures to support large-scale, high-traffic workloads. \n Administer and maintain clusters across PostgreSQL \n Design and operate backup, recovery, and disaster recovery strategies, ensuring business continuity. \n Automate operational processes, including scaling, monitori",
+   "score": 55,
+   "matched": [
+    "SQL",
+    "PostgreSQL",
+    "DBA",
+    "Python",
+    "Git"
+   ],
+   "missing": [
+    "aws",
+    "azure",
+    "kubernetes",
+    "terraform",
+    "kafka"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/canonical/jobs/senior-software-engineer-digital-workplace",
+   "source": "Himalayas",
+   "title": "Senior Software Engineer - Digital Workplace",
+   "company": "Canonical",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/canonical/jobs/senior-software-engineer-digital-workplace?utm_source=api",
+   "posted": "2026-12-24T19:33:48.000Z",
+   "deadline": "2027-01-22T17:35:35.000Z",
+   "tags": [
+    "Software-Engineer",
+    "Web-Engineer",
+    "Backend-Engineer",
+    "Frontend-Engineer",
+    "Software-Developer"
+   ],
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\n The company is founder-led, profitable, an",
+   "score": 54,
+   "matched": [
+    "PostgreSQL",
+    "Python",
+    "REST APIs",
+    "React"
+   ],
+   "missing": [
+    "typescript",
+    "kubernetes"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-24T20:31:31.506Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/new-generation-group/jobs/full-stack-systems-engineer",
+   "source": "Himalayas",
+   "title": "Full Stack Systems Engineer",
+   "company": "New Generation Group",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/new-generation-group/jobs/full-stack-systems-engineer?utm_source=api",
+   "posted": "2026-12-16T21:38:08.000Z",
+   "deadline": "2027-02-14T21:38:08.000Z",
+   "tags": [
+    "Full-Stack-Engineer",
+    "Telecommunications",
+    "Fullstack-Development",
+    "Systems-Engineering",
+    "Digital-Transformation",
+    "Systems-Engineer",
+    "Software-Engineer"
+   ],
+   "summary": "This is a remote position.\n Are you a talented Full Stack Systems Engineer looking for an exciting opportunity to make an impact in the telecommunications industry? we are on the forefront of digital transformation, and we want you to be part of our innovative team! Our ideal candidates must be able to travel 50% of the time to countries such as Uganda, Rwanda, DRC, Angola, Zimbabwe, and Kenya. A valid passport is required for the contract. This is an initial 6 month contract with the potential for further extension based on the project requirements. \n Key Responsibilities \n Design and Develop : Create scalable and robust systems by leveraging both front-end and back-end technologies.\n Telec",
+   "score": 52,
+   "matched": [
+    "Java",
+    "Python",
+    "JavaScript",
+    "Node.js",
+    "HTML/CSS"
+   ],
+   "missing": [
+    "aws"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-03T17:08:35.550Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/manara/jobs/rockstar-fullstack-developer",
+   "source": "Himalayas",
+   "title": "Rockstar Fullstack Developer",
+   "company": "Manara",
+   "location": "196 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/manara/jobs/rockstar-fullstack-developer?utm_source=api",
+   "posted": "2026-12-01T04:30:28.000Z",
+   "deadline": "2027-01-30T04:30:28.000Z",
+   "tags": [
+    "Full-Stack-Developer",
+    "Software-Engineer",
+    "Web-Developer",
+    "Front-End-Developer",
+    "Backend-Engineer"
+   ],
+   "summary": "Note: We aren't currently actively hiring for this role but we're always open to stellar candidates. Think you have a story that would wow us? Apply and we'll find out! We'll always find a place on the team for a rockstar!\n About Us \n Manara is a social impact startup whose mission is to unlock human potential and diversify the global tech sector while uplifting the economies of the Middle East & North Africa (MENA), with an emphasis on Palestine and women. The region has the highest youth unemployment in the world (higher than sub-Saharan Africa) despite high levels of tertiary education. Women are particularly impacted: in Palestine, 52% of computer science students are women, but 83% of t",
+   "score": 52,
+   "matched": [
+    "PostgreSQL",
+    "JavaScript",
+    "Node.js",
+    "Next.js"
+   ],
+   "missing": [
+    "aws"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-01T05:39:11.451Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/wpt-global/jobs/senior-data-applications-engineer",
+   "source": "Himalayas",
+   "title": "Senior Data Applications Engineer",
+   "company": "WPT Global",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/wpt-global/jobs/senior-data-applications-engineer?utm_source=api",
+   "posted": "2026-12-12T16:52:48.000Z",
+   "deadline": "2027-02-10T16:52:48.000Z",
+   "tags": [
+    "Data-Engineer",
+    "Software-Engineer",
+    "Backend-Engineer",
+    "Full-Stack-Developer",
+    "Data-Platform-Engineer",
+    "Data-Engineering",
+    "Analytics-Engineer"
+   ],
+   "summary": "About WPT Global \n Since WPT’s inaugural high-stakes televised poker games in 2003, the brand has symbolised poker prominence. Today, WPT Global is building the next generation of online poker and gaming experiences for players around the world.\n The Role \n We’re looking for a Senior Data Applications Engineer to join our small, all-senior data team.\n We build the data models, pipelines and applications that support the business, from product and marketing analytics through to fraud detection and internal operational tools.\n We work AI-first . Coding agents write a significant amount of our code, while we focus on architecture, testing, guardrails and making sure AI-assisted development is s",
+   "score": 50,
+   "matched": [
+    "SQL",
+    "PostgreSQL",
+    "MySQL",
+    "Python",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Docker",
+    "Next.js"
+   ],
+   "missing": [
+    "typescript",
+    "aws",
+    "kubernetes",
+    "fastapi",
+    "ci/cd"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-06T14:05:23.445Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/moneyhash/jobs/backend-software-engineer-senior-remote-emea",
+   "source": "Himalayas",
+   "title": "Backend Software Engineer [Senior] [Remote - EMEA]",
+   "company": "MoneyHash",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/moneyhash/jobs/backend-software-engineer-senior-remote-emea?utm_source=api",
+   "posted": "2026-12-05T16:48:45.000Z",
+   "deadline": "2027-02-03T16:48:45.000Z",
+   "tags": [
+    "Backend-Engineer",
+    "Software-Engineer",
+    "Backend-Engineer-(Java-Kotlin)",
+    "Backend-Development",
+    "Java-Backend-Engineer",
+    "Java-Backend-Developer",
+    "Backend-Developer-(Java-Spring-AWS)",
+    "Backend-Engineering"
+   ],
+   "summary": "About MoneyHash \n MoneyHash is building the future of API-based payment infrastructure. Our easy-install APIs consolidate the revenue cycle across geographies, functions, and use cases. We're saving our clients time and money, boosting product performance, unlocking new business opportunities, and reducing tech debt.\n We're one of the fastest-growing payment infrastructure companies in emerging markets, and we know that building the right team is crucial to realizing our potential. At MoneyHash , we champion human empathy as well as work excellence. Join us and let's explore this journey together!\n What You'll Be Doing\n Design and implement highly secure, fault-tolerant APIs and distributed ",
+   "score": 50,
+   "matched": [
+    "PostgreSQL",
+    "Java",
+    "REST APIs",
+    "Docker",
+    "Testes"
+   ],
+   "missing": [
+    "kotlin",
+    "aws",
+    "kubernetes",
+    "redis",
+    "django",
+    "spring",
+    "ci/cd"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/micro1/jobs/senior-webflow-developer",
+   "source": "Himalayas",
+   "title": "Senior Webflow Developer",
+   "company": "micro1",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/micro1/jobs/senior-webflow-developer?utm_source=api",
+   "posted": "2026-12-04T21:20:25.000Z",
+   "deadline": "2027-02-02T21:20:25.000Z",
+   "tags": [
+    "Webflow-Designer",
+    "Webflow-Developer",
+    "Web-Developer",
+    "Web-Designer",
+    "Front-End-Developer"
+   ],
+   "summary": "Senior Webflow Developer\n Job Type: Part-time\n Location: Remote\n Job Summary:\n Join our team as a Senior Webflow Developer and drive the creation of visually stunning, interactive, and high-converting web experiences. You will play a pivotal role in translating design concepts into seamless, responsive Webflow sites, with a strong focus on performance, SEO, and advanced web animation. This is a fantastic opportunity for an expert developer passionate about building standout digital experiences and collaborating with cross-functional teams.\n Key Responsibilities:\n Own the end-to-end development of Webflow sites, converting Figma designs into pixel-perfect, responsive pages.\n Implement, manage",
+   "score": 50,
+   "matched": [
+    "REST APIs",
+    "JavaScript",
+    "HTML/CSS"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-04T22:25:53.519Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/jobtome/jobs/senior-backend-developer-go-full-remote-european-timezones-only-utc-1-to-u",
+   "source": "Himalayas",
+   "title": "Senior Backend Developer (Go) — Full Remote, European Timezones Only (UTC−1 to U",
+   "company": "Jobtome",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/jobtome/jobs/senior-backend-developer-go-full-remote-european-timezones-only-utc-1-to-u?utm_source=api",
+   "posted": "2026-12-01T16:59:53.000Z",
+   "deadline": "2027-01-30T16:59:53.000Z",
+   "tags": [
+    "Backend-Engineer",
+    "Go-Developer",
+    "Software-Engineer",
+    "GoLang-Backend-Developer",
+    "GoLang-Backend-Engineer",
+    "Golang-Developer",
+    "Golang-Software-Engineer",
+    "Backend-Engineering"
+   ],
+   "summary": "Read this first — two non-negotiables\n Go is the job, not a bonus skill. We're only considering candidates with 5+ years of hands-on, production experience in Go . If Go isn't (one of) your primary languages, this role won't be a match — and we'd rather save you the time.\n You must live in a European timezone (UTC−1 to UTC+3). This is a hard requirement. Applications from outside this range won't be considered, regardless of how strong the profile is.\n Still with us? Great — here's why this role is worth your attention. \n Who we are\n We're Jobtome () — an HR Tech company building the modern web applications that companies use to run complex hiring and recruitment workflows at scale.\n Our pro",
+   "score": 50,
+   "matched": [
+    "PostgreSQL",
+    "Python",
+    "REST APIs",
+    "Git",
+    "Docker"
+   ],
+   "missing": [
+    "golang",
+    "gcp",
+    "kubernetes",
+    "graphql",
+    "ci/cd"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504",
+   "source": "Himalayas",
+   "title": "Senior Backend Engineer, Real-time Data",
+   "company": "Clera",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504?utm_source=api",
+   "posted": "2026-12-21T03:39:23.000Z",
+   "deadline": "2027-02-19T03:39:23.000Z",
+   "tags": [
+    "Backend-Engineering",
+    "Backend-Engineer-(Java-Kotlin)",
+    "Backend-Data-Engineer",
+    "Backend-Engineer-Database-Systems",
+    "Backend-Engineer",
+    "Java-Backend-Engineer",
+    "Backend-Development",
+    "Data-Platform-Engineer"
+   ],
+   "summary": "About the Role\n Join an early-stage fintech team building trading technology designed to make sophisticated trading more accessible. You will develop the real-time data infrastructure that supports users and connections to trading venues.\n What You'll Do\n Build and maintain high-throughput, event-driven backend systems for streaming market data to concurrent users.\n Develop reliable connections to trading venues and support real-time data flows.\n Contribute to distributed systems and help shape the platform's technology as the company grows.\n What We're Looking For\n At least 8 years of backend engineering experience, with strong software engineering fundamentals.\n Proficiency in Java or Kotl",
+   "score": 49,
+   "matched": [
+    "SQL",
+    "Java",
+    "Python",
+    "React"
+   ],
+   "missing": [
+    "typescript",
+    "kotlin"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-21T12:29:08.681Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/lifted-an-upwork-company/jobs/141904-senior-data-analyst-sql-r-shiny-and-snowflake",
+   "source": "Himalayas",
+   "title": "#141904 - Senior Data Analyst - SQL, R Shiny and Snowflake",
+   "company": "Lifted (an Upwork Company)",
+   "location": "194 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/141904-senior-data-analyst-sql-r-shiny-and-snowflake?utm_source=api",
+   "posted": "2026-12-11T06:04:53.000Z",
+   "deadline": "2027-02-09T06:04:53.000Z",
+   "tags": [
+    "Data-Analyst",
+    "Analytics-Engineer",
+    "People-Analytics-Specialist",
+    "Business-Intelligence-Developer"
+   ],
+   "summary": "This contractor will own development of the vetted SQL queries, with documentation that supports both human and agentic workflows, that underpin a foundational set of governed organizational health metrics. The contractor will query the HR data warehouse, work with Data Engineers to independently vet accuracy, and build six executive dashboard views in RShiny that complement a set of parameterized quarterly report decks and enable deeper-dive exploration of the governed metrics, including display of statistical control limits following methodology developed by the data science team. Deliverables cover up to 36 organizational health metrics and their associated industry benchmarks across six ",
+   "score": 47,
+   "matched": [
+    "SQL",
+    "Python",
+    "Git"
+   ],
+   "missing": [
+    "aws"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-11T07:32:25.792Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/active-theory/jobs/backend-developer-remote",
+   "source": "Himalayas",
+   "title": "Backend Developer, Remote",
+   "company": "Active Theory",
+   "location": "150 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/active-theory/jobs/backend-developer-remote?utm_source=api",
+   "posted": "2026-11-30T17:12:32.000Z",
+   "deadline": "2027-01-29T17:12:32.000Z",
+   "tags": [
+    "Backend-Engineer",
+    "NodeJS-Developer",
+    "Full-Stack-Developer",
+    "DevOps-Engineer",
+    "Backend-API-Developer",
+    "Backend-Web-Developer",
+    "Backend-Systems-Developer",
+    "Developer"
+   ],
+   "summary": "Active Theory is seeking a backend developer and DevOps hybrid to help build out the underlying tech infrastructure behind our Dreamwave events platform.\n This person will work on:\n Backend development primarily in Node.js working closely with GCP and Firebase services - Cloud Functions, Cloud Firestore, Firebase Realtime Database.\n Architect, prototype, scope and develop backend components for each project. Requirements can vary significantly with each project, particular creative execution, and technical requirements.\n Collaborate and communicate with small, multidisciplinary teams together with frontend developers, designers, 3D artists, and producers to develop backend features.\n Work in",
+   "score": 47,
+   "matched": [
+    "SQL",
+    "JavaScript",
+    "Node.js"
+   ],
+   "missing": [
+    "gcp"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/micro1/jobs/backend-engineer-6781189251",
+   "source": "Himalayas",
+   "title": "Backend Engineer",
+   "company": "micro1",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/micro1/jobs/backend-engineer-6781189251?utm_source=api",
+   "posted": "2026-12-22T05:20:13.000Z",
+   "deadline": "2027-02-20T05:20:13.000Z",
+   "tags": [
+    "Backend-Engineer",
+    "Backend-Engineering",
+    "Backend-Infrastructure-Engineer",
+    "Backend-Systems-Engineer",
+    "Backend-Services-Engineer",
+    "Product-Backend-Engineer",
+    "Backend-Platform-Engineer",
+    "Backend-Design-Engineer"
+   ],
+   "summary": "Job Title: Backend Engineer\n Job Type: Contract\n Location: Remote\n micro1 is engaging skilled Backend Engineers to support a customer's innovative AI research project. In this role, you'll apply your server-side development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input.\n This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training experience is not required.\n Scope of Work\n Apply backend engineering expertise to AI research and evaluation tasks.\n Evaluate AI-gen",
+   "score": 46,
+   "matched": [
+    "SQL",
+    "Java",
+    "Python",
+    "Microsoft 365"
+   ],
+   "missing": [
+    "typescript",
+    "rust",
+    "c++"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-22T12:19:56.936Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/onthegosystems/jobs/senior-ruby-on-rails-developer",
+   "source": "Himalayas",
+   "title": "Senior Ruby On Rails  Developer",
+   "company": "OnTheGoSystems",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/onthegosystems/jobs/senior-ruby-on-rails-developer?utm_source=api",
+   "posted": "2026-12-20T02:12:27.000Z",
+   "deadline": "2027-02-18T02:12:26.000Z",
+   "tags": [
+    "Ruby-On-Rails-Developer",
+    "Backend-Engineer",
+    "Software-Engineer",
+    "Web-Developer",
+    "Full-Stack-Developer"
+   ],
+   "summary": "Senior Ruby on Rails Developer \n We’re looking for a Senior Ruby on Rails developer who enjoys owning meaningful features, building reliable systems, and working in a mature, high-trust engineering environment.\n This is an individual contributor role for an experienced backend engineer who cares deeply about code quality, testing, and long-term impact.\n Why Join OTGS?\n Stable & self-funded: Founded in 2007, profitable, and independent — we build for the long term.\n Industry leaders: Creators of WPML, the № 1 multilingual plugin for WordPress, powering over 1.5 million sites\n Real product impact: You’ll work on ATE, a core product at OTGS with real customers, real scale, and real technical ch",
+   "score": 45,
+   "matched": [
+    "SQL",
+    "REST APIs",
+    "React",
+    "Git"
+   ],
+   "missing": [
+    "ruby",
+    "rails",
+    "aws",
+    "wordpress",
+    "ci/cd"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-20T10:30:16.439Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/startup-talents/jobs/senior-backend-engineer-stellar-ecosystem",
+   "source": "Himalayas",
+   "title": "Senior Backend Engineer (Stellar ecosystem)",
+   "company": "Startup Talents",
+   "location": "202 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/startup-talents/jobs/senior-backend-engineer-stellar-ecosystem?utm_source=api",
+   "posted": "2026-12-13T17:00:02.000Z",
+   "deadline": "2027-02-11T17:00:02.000Z",
+   "tags": [
+    "Backend-Engineer",
+    "Blockchain-Engineer",
+    "Blockchain-Backend-Engineer",
+    "Backend-Systems-Engineer",
+    "Backend-Engineer-(Fintech)",
+    "Backend-Engineering",
+    "Backend-Development"
+   ],
+   "summary": "This is a remote position.\n This company is a Web3 player offering a unified API to access all on-chain liquidity across major blockchains in order to simplify multi-chain DeFi for traditional financial institutions, fintechs and service providers, for best price same-chain and cross-chain swaps. \n They are looking for a Senior Backend Engineers who will lead the design, development, and maintenance of the company's backend systems, ensuring they are robust, scalable, and secure. You'll collaborate closely with cross-functional teams, including frontend developers, product managers, and designers, to deliver high-quality software solutions that drive our success. The position will report to ",
+   "score": 45,
+   "matched": [
+    "REST APIs",
+    "JavaScript",
+    "Node.js",
+    "Git",
+    "Docker"
+   ],
+   "missing": [
+    "typescript",
+    "aws",
+    "kubernetes",
+    "redis",
+    "mongodb"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/react-three-js-developer-5301128803",
+   "source": "Himalayas",
+   "title": "React (Three.js) developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/react-three-js-developer-5301128803?utm_source=api",
+   "posted": "2026-12-11T16:42:17.000Z",
+   "deadline": "2027-02-09T16:42:17.000Z",
+   "tags": [
+    "React-Developer",
+    "Front-End-Developer",
+    "Three.Js-Developer",
+    "Web-Developer",
+    "JavaScript-Developer",
+    "React-Frontend-Developer",
+    "Frontend-React-Developer",
+    "3D-Web-Developer"
+   ],
+   "summary": "We are looking for a talented and experienced React (Three.js) Developer to join our innovative team and help develop cutting-edge mobile solutions that align with our commitment to excellence.\n Requirements: ﻿\n 3.5+ years of professional experience in web development with a strong focus on React.js\n Proficiency in Three.js for creating 3D graphics and visualizations\n Experience with state management libraries (such as Redux)\n Solid understanding of web technologies\n Familiarity with version control systems such as Git\n Strong problem-solving skills and the ability to work independently or as part of a team\n Excellent communication skills and a collaborative mindset\n What We Offer:\n Remote j",
+   "score": 45,
+   "matched": [
+    "JavaScript",
+    "React",
+    "Git"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-11T21:35:33.418Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/spotter-labs/jobs/remote-fullstack-engineer-react-django-ai-systems-5341916289",
+   "source": "Himalayas",
+   "title": "Remote FullStack Engineer – React + Django – AI Systems",
+   "company": "Spotter Labs",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/spotter-labs/jobs/remote-fullstack-engineer-react-django-ai-systems-5341916289?utm_source=api",
+   "posted": "2026-12-03T01:21:42.000Z",
+   "deadline": "2027-01-01T19:55:18.000Z",
+   "tags": [
+    "Full-Stack-Developer-(JavaScript-Python)",
+    "AI-Full-Stack-Engineer",
+    "Python-Fullstack-Engineer",
+    "Full-Stack-AI-Developer-(Python-Azure)",
+    "Full-Stack-AI-Engineer",
+    "Full-Stack-Engineer",
+    "Full-Stack-Developer",
+    "React-Developer"
+   ],
+   "summary": "We're a remote, product-focused startup building AI- and algorithm-driven systems. We're\nlooking for a FullStack Engineer who can move fluidly between React frontends and Django\nbackends.\nYou'll own features end-to-end: from designing the data model, building the API, to crafting the\nUI that brings it all together. You'll work with a small distributed team across several countries,\nshipping fast and iterating based on real feedback.\n What You'll Do\n Build and ship complete features across React frontend and Django backend.\n Develop responsive web apps using React and Material UI (MUI). \n Design backend services and APIs using Python + Django (DRF or similar).\n Create clean, responsive UIs wi",
+   "score": 45,
+   "matched": [
+    "Python",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Docker"
+   ],
+   "missing": [
+    "azure",
+    "gcp",
+    "kubernetes",
+    "redis",
+    "django"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-03T17:08:35.550Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/fuelerate/jobs/shopify-developer",
+   "source": "Himalayas",
+   "title": "Shopify Developer",
+   "company": "Fuelerate",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/fuelerate/jobs/shopify-developer?utm_source=api",
+   "posted": "2026-11-30T21:11:18.000Z",
+   "deadline": "2027-01-29T21:11:17.000Z",
+   "tags": [
+    "Shopify-Developer",
+    "Front-End-Developer",
+    "Web-Developer",
+    "E-Commerce-Developer"
+   ],
+   "summary": "Do you love turning clean Figma designs into fast, scalable Shopify builds? \n In this role, you’re not just coding sections. You are building high-performing Shopify stores that power real eCommerce growth.\n If you enjoy solving problems, writing clean code, and shipping projects without being babysat, this is your role.\n At Fuelerate , development is not about “just making it work.”\nIt’s about building clean, scalable foundations that perform under pressure.\nWe value ownership, speed, quality, and problem-solving.\n You’ll thrive here if:\n You fix problems before being asked\n You think logically\n You care about code quality\n You move fast but clean\n You won't enjoy this role if:\n You need co",
+   "score": 45,
+   "matched": [
+    "JavaScript",
+    "HTML/CSS",
+    "Git"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-01T05:39:11.451Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/rise-data-labs/jobs/ai-data-annotation-and-sql-specialist",
+   "source": "Himalayas",
+   "title": "AI Data Annotation and SQL Specialist",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-data-annotation-and-sql-specialist?utm_source=api",
+   "posted": "2026-11-30T19:43:28.000Z",
+   "deadline": "2027-01-29T19:43:27.000Z",
+   "tags": [
+    "Data-Annotator",
+    "SQL-Specialist",
+    "Data-Quality-Specialist",
+    "Machine-Learning-Data-Specialist",
+    "Data-Analyst"
+   ],
+   "summary": "About this opportunity.\n About Rise Data Labs \n Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation.\n Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ourselves on our attention to detail, domain expertise, and commitment to delivering accurate, high-qua",
+   "score": 45,
+   "matched": [
+    "SQL",
+    "Python"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-01T05:39:11.451Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/rise-data-labs/jobs/c-ai-trainer-and-data-specialist",
+   "source": "Himalayas",
+   "title": "C# AI Trainer and Data Specialist",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/rise-data-labs/jobs/c-ai-trainer-and-data-specialist?utm_source=api",
+   "posted": "2026-11-30T11:28:58.000Z",
+   "deadline": "2027-01-29T11:28:58.000Z",
+   "tags": [
+    "Data-Annotator",
+    "Data-Specialist",
+    "Training-Data-Specialist",
+    "AI-Training"
+   ],
+   "summary": "About this opportunity.\n About Rise Data Labs \n Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation.\n Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ourselves on our attention to detail, domain expertise, and commitment to delivering accurate, high-qua",
+   "score": 45,
+   "matched": [
+    "C#"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-30T16:24:50.733Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr",
+   "source": "Himalayas",
+   "title": "AI Developer - Fully Remote | Up to $140/hr",
+   "company": "Mercor",
+   "location": "107 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr?utm_source=api",
+   "posted": "2026-11-30T10:45:44.000Z",
+   "deadline": "2027-01-29T10:45:44.000Z",
+   "tags": [
+    "AI-Developer",
+    "Software-Developer",
+    "Machine-Learning-Engineer",
+    "Simulation-Engineer"
+   ],
+   "summary": "About the job\n Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey .\n Position: Materials Science, Chemistry & Physics Simulation (Must own MacBook)\n Type: Contract \n Compensation: $40–$140/hour \n Location: Remote \n Commitment: 10–20 hours/week \n Role Responsibilities\n Complete and narrate real software development tasks on your Mac. Tasks include building, debugging, refactoring, and reviewing code to create high-quality training data for advanced AI models .\n Evaluate and improve AI model performance by working thr",
+   "score": 44,
+   "matched": [
+    "Java",
+    "Python",
+    "JavaScript",
+    "Git"
+   ],
+   "missing": [
+    "typescript",
+    "swift"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-02T13:01:45.577Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist",
+   "source": "Himalayas",
+   "title": "C# AI Training Specialist",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist?utm_source=api",
+   "posted": "2026-11-30T05:53:28.000Z",
+   "deadline": "2027-01-29T05:53:27.000Z",
+   "tags": [
+    "AI-Training-Specialist",
+    "Data-Annotator",
+    "AI-Data-Quality-Specialist",
+    "C++-Developer",
+    "Machine-Learning-Data-Specialist"
+   ],
+   "summary": "About this opportunity.\n About Rise Data Labs \n Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation.\n Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ourselves on our attention to detail, domain expertise, and commitment to delivering accurate, high-qua",
+   "score": 42,
+   "matched": [
+    "C#"
+   ],
+   "missing": [
+    "c++"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-30T16:24:50.733Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/micro1/jobs/software-developer-8968717856",
+   "source": "Himalayas",
+   "title": "Software Developer",
+   "company": "micro1",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/micro1/jobs/software-developer-8968717856?utm_source=api",
+   "posted": "2026-12-22T05:20:14.000Z",
+   "deadline": "2027-02-20T05:20:13.000Z",
+   "tags": [
+    "Software-Developer",
+    "Software-Engineer-Developer",
+    "Software-Application-Developer",
+    "Software-Applications-Developer",
+    "Software-Development",
+    "Software-Developer-Python",
+    "Software-Development-Specialist",
+    "Software-Engineer"
+   ],
+   "summary": "Job Title: Software Developer\n Job Type: Contract\n Location: Remote\n micro1 is engaging skilled Software Developers to support a customer's innovative AI research project. In this role, you'll apply your coding and software development expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input.\n This opportunity is ideal for professionals with a strong coding background and hands-on experience using Claude with Google Workspace, Microsoft Office, and Claude Cowork. Prior AI training experience is not required.\n Scope of Work\n Apply software development expertise to AI research and evaluation tasks.\n Ev",
+   "score": 41,
+   "matched": [
+    "Java",
+    "Python",
+    "JavaScript",
+    "Microsoft 365"
+   ],
+   "missing": [
+    "typescript",
+    "rust",
+    "c++"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-22T12:19:56.936Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/sequra/jobs/senior-software-engineer",
+   "source": "Himalayas",
+   "title": "Senior Software Engineer",
+   "company": "SeQura",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/sequra/jobs/senior-software-engineer?utm_source=api",
+   "posted": "2026-12-12T16:52:56.000Z",
+   "deadline": "2027-02-10T16:52:56.000Z",
+   "tags": [
+    "Software-Engineer",
+    "Backend-Engineer",
+    "Full-Stack-Developer",
+    "Web-Development"
+   ],
+   "summary": "About seQura\n seQura provides innovative, flexible and easy-to-use payment technologies that help merchants acquire, convert and retain more customers.\n We make a difference in sales performance by tailoring our solutions to different sectors, to address their unique pain points and deliver superior results in Retail, Education, Eyewear, Repairs and Travel.\nWe also empower smart shopping to consumers who seek more value, convenience, and flexibility in their shopping, with new payment experiences that allow them to save, access interest-free credit, or pay in small, comfortable instalments of up to 24 months.\n Born in Barcelona, seQura is a privately-owned fintech, currently expanding throug",
+   "score": 41,
+   "matched": [
+    "Java",
+    "Python",
+    "JavaScript",
+    "Testes"
+   ],
+   "missing": [
+    "ruby",
+    "rails",
+    "kotlin"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-03T17:08:35.550Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/canonical/jobs/software-engineer-secure-container-images",
+   "source": "Himalayas",
+   "title": "Software Engineer - Secure Container Images",
+   "company": "Canonical",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/canonical/jobs/software-engineer-secure-container-images?utm_source=api",
+   "posted": "2026-12-01T17:04:31.000Z",
+   "deadline": "2027-01-30T17:04:31.000Z",
+   "tags": [
+    "Software-Engineer",
+    "Container-Engineering",
+    "DevSecOps-Engineering",
+    "Release-Engineering",
+    "Platform-Engineering",
+    "Container-Security-Engineer",
+    "Container-Security-Engineering",
+    "Security-Software-Engineer"
+   ],
+   "summary": "With more than 10 billion pulls , Canonical 's container images are trusted by developers worldwide to build and run software securely and at scale. That trust rests on our commitment to hardened, production-ready images.\n We are advancing the state of the art with a new generation of Ubuntu-based container images we call \"rocks\": minimal images engineered for performance and usability and backed by long-term security commitments. As a member of the team, you will own the path from upstream source to published image, turning open source software into tested, signed, and continuously maintained artifacts that developers can deploy with confidence.\n This is fast-paced, multi-disciplinary softw",
+   "score": 41,
+   "matched": [
+    "Python",
+    "Git",
+    "Docker",
+    "Linux/Windows Server"
+   ],
+   "missing": [
+    "rust",
+    "kubernetes",
+    "ci/cd"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation",
+   "source": "Himalayas",
+   "title": "Software Engineer, Data, Databases and Storage (AI Task Creation)",
+   "company": "G2i Inc.",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation?utm_source=api",
+   "posted": "2026-12-25T03:12:55.000Z",
+   "deadline": "2027-02-23T03:12:54.000Z",
+   "tags": [
+    "Data-Engineering-Software-Engineer",
+    "AI-Data-Platform-Engineer",
+    "AI-Data-Engineer",
+    "AI-Data-Infrastructure-Engineer",
+    "Software-Engineer",
+    "Data-Platform-Engineer",
+    "Data-Engineer"
+   ],
+   "summary": "Remote | Independent contractor | Competitive pay per accepted task\n About the work\n G2i is looking for software engineers with real depth in data, databases and storage. That includes database engineers, storage engineers and data platform engineers. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. Your field knowledge is what makes these tasks hard enough to test a frontier model.\n What you'll do\n Design original coding tasks from your field\n Build everything a task needs: a working reference solution, usually several thousand lines of code, plus the tests and grader that check an AI agent's ",
+   "score": 40,
+   "matched": [
+    "SQL"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-25T20:28:31.359Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/mercor/jobs/backend-developer-fully-remote-upto-85-hr-8929037697",
+   "source": "Himalayas",
+   "title": "Backend Developer - Fully Remote | Upto $85/hr",
+   "company": "Mercor",
+   "location": "107 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/mercor/jobs/backend-developer-fully-remote-upto-85-hr-8929037697?utm_source=api",
+   "posted": "2026-12-18T23:38:06.000Z",
+   "deadline": "2027-02-16T23:38:05.000Z",
+   "tags": [
+    "Backend-Engineer",
+    "Software-Engineer",
+    "API-Developer",
+    "Microservices-Engineer"
+   ],
+   "summary": "About the job\n Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey .\n Position: Backend Engineer (Coding Agent Experience)\n Type: Contract \n Compensation: $85/hour \n Location: Remote \n Role Responsibilities\n Use frontier AI coding agents to complete and evaluate complex engineering tasks.\n Review model-generated code for correctness, quality, maintainability, and performance.\n Identify bugs, edge cases, and failure modes in model outputs.\n Compare outputs from multiple frontier models and assess their strengths and w",
+   "score": 40,
+   "matched": [
+    "REST APIs"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-19T10:24:21.868Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/hivex/jobs/workday-developer-6922048812",
+   "source": "Himalayas",
+   "title": "Workday developer",
+   "company": "Hivex",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/hivex/jobs/workday-developer-6922048812?utm_source=api",
+   "posted": "2026-12-10T16:42:46.000Z",
+   "deadline": "2027-02-08T16:42:46.000Z",
+   "tags": [
+    "Workday-Developer",
+    "Workday-Engineer",
+    "Workday-Integration-Developer",
+    "Workday-Technical-Consultant",
+    "Workday-Prism",
+    "Workday-Development",
+    "Workday-Technical-Developer",
+    "Workday-Solutions-Developer"
+   ],
+   "summary": "We are looking for talented and experienced with different seniority-level Workday Engineers to join our creative team and contribute to developing cutting-edge solutions that align with our commitment to excellence.\n Requirements:\n Proven experience with relevant development or engineering experience or combination of education, training and experience\n Proven experience with integration/reporting development work in a global Workday application suite\n Integration experience with Prism, Accounting Center, Procurement and Extend\n Experienced in inbound/outbound integrations using Cloud Connect, Document Transformation Connectors, EIBs, RaaS, and Workday Studio\n Experienced with Workday Stand",
+   "score": 40,
+   "matched": [
+    "SQL"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-10T20:27:03.696Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/surfe/jobs/senior-backend-engineer",
+   "source": "Himalayas",
+   "title": "Senior Backend Engineer",
+   "company": "Surfe",
+   "location": "148 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/surfe/jobs/senior-backend-engineer?utm_source=api",
+   "posted": "2026-12-06T17:06:36.000Z",
+   "deadline": "2027-02-04T17:06:36.000Z",
+   "tags": [
+    "Backend-Engineer",
+    "Software-Engineer",
+    "Systems-Engineer",
+    "Backend-Engineering",
+    "Backend-Development",
+    "Java-Backend-Engineer",
+    "Backend-Engineer-(Java-Kotlin)",
+    "Ruby-Backend-Engineer"
+   ],
+   "summary": "Who You Are\n We're looking for a Senior Backend Engineer who thrives in high-ownership environments and knows what it takes to build, ship, and operate distributed systems at scale, not just design them.\n You’ll help build and scale a product that relies on reliable, high-throughput backend services\nand strong operational maturity. This is a hands-on senior role: you will design, code, ship,\noperate, and continuously improve distributed systems in production.\n You're someone who has seen production fail, learned from it, and built better systems because of it. You care about observability, reliability, and code quality not as checkboxes but as craft. You're comfortable with ambiguity, collab",
+   "score": 40,
+   "matched": [
+    "PostgreSQL",
+    "Java",
+    "Git",
+    "Docker"
+   ],
+   "missing": [
+    "ruby",
+    "kotlin",
+    "aws",
+    "kubernetes",
+    "terraform",
+    "kafka",
+    "rabbitmq",
+    "redis",
+    "mongodb",
+    "ci/cd"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-sql-data-expert",
+   "source": "Himalayas",
+   "title": "AI Training Specialist - SQL Data Expert",
+   "company": "Rise Data Labs",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-sql-data-expert?utm_source=api",
+   "posted": "2026-11-30T10:41:09.000Z",
+   "deadline": "2027-01-29T10:41:08.000Z",
+   "tags": [
+    "AI-Training-Specialist",
+    "Data-Annotator",
+    "Data-Analyst",
+    "Data-Quality-Analyst",
+    "Data-Scientist"
+   ],
+   "summary": "About this opportunity.\n About Rise Data Labs \n Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation.\n Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ourselves on our attention to detail, domain expertise, and commitment to delivering accurate, high-qua",
+   "score": 40,
+   "matched": [
+    "SQL"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-30T16:24:50.733Z"
+  },
+  {
+   "id": "jc-171766",
+   "source": "Jobicy",
+   "title": "Mid-level Backend Software Engineer | Professional Services",
+   "company": "Wellhub",
+   "location": "Brazil",
+   "url": "https://jobicy.com/jobs/171766-mid-level-backend-software-engineer-professional-services",
+   "posted": "2026-12-26T07:20:58.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. \n GET TO KNOW US \n At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we’re on a mission to make every company a wellness company.\n We believe work should be fulfilling, inspiring, and balanced. Here, you’ll find a team that values wellbeing, collaboration, and different perspectives, where passion and creativity push boundaries to create real impact. Your contributions will help shape a he",
+   "score": 79,
+   "matched": [
+    "SQL",
+    "PostgreSQL",
+    "MySQL",
+    "REST APIs",
+    "JavaScript",
+    "Node.js",
+    "Docker"
+   ],
+   "missing": [
+    "typescript",
+    "kubernetes"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-26T11:22:28.332Z"
+  },
+  {
+   "id": "re-2069746",
+   "source": "Remotive",
+   "title": "Tech Lead Full-Stack Rails Engineer",
+   "company": "Mitre Media",
+   "location": "USA, Canada, USA timezones",
+   "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+   "posted": "2026-12-14T20:34:41.000Z",
+   "deadline": null,
+   "tags": [
+    "api",
+    "CSS",
+    "docker",
+    "elasticsearch",
+    "fullstack",
+    "html",
+    "javascript",
+    "kubernetes",
+    "postgresql",
+    "react"
+   ],
+   "summary": "About Mitre Media \n Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and advertising solutions. Join our lean, entrepreneurial team to shape the future of AI-powered investing from your location ±3 hours from Eastern Time. \n Our users are deeply engaged, spending over 5 minutes per visit with a bounce rate below 10%, researching investments across hundreds ",
+   "score": 75,
+   "matched": [
+    "PostgreSQL",
+    "MySQL",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "HTML/CSS",
+    "Git",
+    "Docker",
+    "Tailwind"
+   ],
+   "missing": [
+    "ruby",
+    "rails",
+    "kubernetes",
+    "redis",
+    "elasticsearch"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-16T15:42:54.134Z"
+  },
+  {
+   "id": "re-2091138",
+   "source": "Remotive",
+   "title": "Senior React Full-stack Developer",
+   "company": "Lemon.io",
+   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+   "posted": "2026-12-18T17:17:18.000Z",
+   "deadline": null,
+   "tags": [
+    ".Net",
+    "android",
+    "AWS",
+    "C++",
+    "fullstack",
+    "golang",
+    "ios",
+    "java",
+    "magento",
+    "node.js"
+   ],
+   "summary": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.\n What you get \n Competitive rate, based on your seniority and skills\n We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.\n Flexible schedule. Work async or with a small overlap with the team’s hours.\n No micromanagement, no screen trackers\n Direct work with clients, most of them with technical backgrounds\n Ongoing support from your application through every project, plus a community of engi",
+   "score": 70,
+   "matched": [
+    ".NET",
+    "PHP",
+    "Java",
+    "Python",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Next.js"
+   ],
+   "missing": [
+    "typescript",
+    "angular",
+    "vue",
+    "golang",
+    "rust",
+    "ruby",
+    "rails",
+    "scala",
+    "c++",
+    "aws",
+    "wordpress"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-20T10:30:16.439Z"
+  },
+  {
+   "id": "ro-1139381",
+   "source": "Remote OK",
+   "title": "AWS Developer (Remote Opportunity)",
+   "company": "Mind Computing",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+   "posted": "2026-12-21T22:20:07.000Z",
+   "deadline": null,
+   "tags": [
+    "devops"
+   ],
+   "summary": "Mind Computing is seeking a fulltime, 100% remote AWS Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have hands on experience designing, developing, and implementing scalable, secure, and high-performance cloud-based applications using Amazon Web Services (AWS). This individual will bring strong expertise in AWS services, application development, cloud architecture, and DevOps practices. \n The AWS Developer will collaborate with cross-functional teams to build cloud-native solutions, develop application integrations, and optimize cloud environments to meet business and technical requirements. \n The candidate must reside within the contin",
+   "score": 68,
+   "matched": [
+    "SQL",
+    "Java",
+    "Python",
+    "REST APIs",
+    "JavaScript",
+    "Node.js",
+    "Docker",
+    "Redes"
+   ],
+   "missing": [
+    "aws",
+    "kubernetes",
+    "terraform",
+    "ci/cd"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-23T11:55:37.034Z"
+  },
+  {
+   "id": "jc-171442",
+   "source": "Jobicy",
+   "title": "Senior Software Engineer – Data Focused",
+   "company": "Attain Talent",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/171442-senior-software-engineer-data-focused",
+   "posted": "2026-12-25T07:12:04.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "Attain Talent seeks a Senior Software Engineer who enjoys solving practical problems and seeing work through. You'll help build AirHub, a modern platform replacing eleven legacy EPA systems, as part of a small team where engineers contribute across the development lifecycle.\n You'll build features, connect systems, investigate existing behavior, and help deliver reliable software, with at least an initial focus on helping with some tricky data migration projects. We value curiosity, judgment, and the ability to turn an unclear request into a useful result.\n Your Impact\n Deliver working software: take features and fixes from understanding the need through implementation, testing, and release ",
+   "score": 66,
+   "matched": [
+    "SQL",
+    "PostgreSQL",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Node.js"
+   ],
+   "missing": [
+    "typescript",
+    "aws",
+    "kafka"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-25T11:52:20.130Z"
+  },
+  {
+   "id": "jc-171480",
+   "source": "Jobicy",
+   "title": "Senior Full Stack Engineer - Nest.JS/Vue.JS (Remote Brazil)",
+   "company": "Loadsmart",
+   "location": "Brazil",
+   "url": "https://jobicy.com/jobs/171480-senior-full-stack-engineer-nest-js-vue-js-remote-brazil",
+   "posted": "2026-12-25T10:16:25.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? \n Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)!\n We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future of freight by helping shippers, brokers, warehouses and carriers to move more with less.\n With headquarters in Chicago and a globally distributed remote team, Loadsmart continues to attract top talent committed to driving meaningful change. We seek professionals who embody our core values: curiosity, clarity, results, commitment, and teamwork.\n We are looking for a Senior Full Stack Engineer t",
+   "score": 61,
+   "matched": [
+    "PostgreSQL",
+    "REST APIs",
+    "JavaScript",
+    "Node.js",
+    "HTML/CSS",
+    "JWT"
+   ],
+   "missing": [
+    "typescript",
+    "vue",
+    "elasticsearch"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-25T20:28:31.359Z"
+  },
+  {
+   "id": "jc-171678",
+   "source": "Jobicy",
+   "title": "Software Developer",
+   "company": "Tubi",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/171678-software-developer-3",
+   "posted": "2026-12-26T00:20:53.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Any"
+   ],
+   "summary": "Software Developer ( Tubi , Inc.; San Francisco, California): Work with product management and other stakeholders (Backend, product, and UI/UX) to iterate on new features. Expertise as a technical subject matter expert: Mentoring fellow engineers, demonstrating technical expertise, and leading a small team in solving challenging programming and design problems. Consistently ship small features and improvements with minimal guidance and support from other team members. Collaborate with the team on larger projects. Help improve the overall experience of our product by improving the quality of the Frontend features in your group and those that benefit other groups. Help identify areas of improv",
+   "score": 60,
+   "matched": [
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "HTML/CSS",
+    "Git"
+   ],
+   "missing": [],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-26T11:22:28.332Z"
+  },
+  {
+   "id": "jc-171087",
+   "source": "Jobicy",
+   "title": "Senior Software Engineer",
+   "company": "Focus Consulting LLC",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/171087-senior-software-engineer-42",
+   "posted": "2026-12-24T08:10:39.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "About Focus \n Focus is a digital services firm dedicated to delivering on projects with impact in the civic tech space. We partner with states and federal agencies—including the Department of State, IRS, and the Department of Education—transform outdated systems into modern, efficient solutions that deliver better outcomes for citizens.\n At Focus, we believe in doing impactful work while maintaining a healthy work-life balance. We encourage our team to log off at the end of the day, take time off when needed, and bring their best selves to work. We are intentional about staying on the cutting edge of our tooling and practices—from modern cloud development environments to integrating AI into ",
+   "score": 60,
+   "matched": [
+    "SQL",
+    "PostgreSQL",
+    "Python",
+    "REST APIs",
+    "JavaScript",
+    "Git"
+   ],
+   "missing": [
+    "aws",
+    "kubernetes",
+    "terraform",
+    "django",
+    "flask",
+    "ci/cd"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-24T12:00:22.060Z"
+  },
+  {
+   "id": "jc-171500",
+   "source": "Jobicy",
+   "title": "Fullstack Engineer",
+   "company": "Dispatch",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/171500-fullstack-engineer-3",
+   "posted": "2026-12-25T12:15:35.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Any"
+   ],
+   "summary": "About Us \n The financial advisory industry is a $80T market in the US, but has seen little technological innovation compared to the self-service market (Robinhood, Betterment, Wealthfront, SoFi). Client data management is a universally painful and expensive problem for financial advisors. Today, advisors manually collect, update, and utilize client data across the 7-10 software tools that they use to run their business. Data transcription and translation across systems is time-consuming and error-prone, leading to costly inefficiencies and embarrassing client-facing problems. Managing data access control, audit logs, and compliance is a constant challenge, particularly in larger organization",
+   "score": 59,
+   "matched": [
+    "PostgreSQL",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Node.js"
+   ],
+   "missing": [
+    "typescript",
+    "golang"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-25T20:28:31.359Z"
+  },
+  {
+   "id": "jc-171777",
+   "source": "Jobicy",
+   "title": "Software Engineer Intern",
+   "company": "ShopBack",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/171777-software-engineer-intern",
+   "posted": "2026-12-26T08:20:53.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Entry-Level, Junior"
+   ],
+   "summary": "Our Journey \n The ShopBack Group is Asia-Pacific's leading shopping and rewards platform, trusted by over 20 million active members across 13 markets, including Germany and the United States. Driven by the vision to make every day more rewarding, ShopBack saves members money and time with more ways to earn and more to do with what they earn, and empowers merchants and brand partners to effectively engage its members. Founded in Singapore in 2014, ShopBack now powers over US$5.5 billion in annual sales and half a million transactions a day for more than 20,000 online and in-store partners.\n As a ShopBack intern, you do real work and deliver real impact. You ship code that goes to production a",
+   "score": 56,
+   "matched": [
+    "PostgreSQL",
+    "REST APIs",
+    "JavaScript",
+    "Node.js",
+    "Git"
+   ],
+   "missing": [
+    "typescript",
+    "kubernetes",
+    "kafka"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-26T11:22:28.332Z"
+  },
+  {
+   "id": "jc-171727",
+   "source": "Jobicy",
+   "title": "Senior Full-Stack Software Engineer",
+   "company": "Amplify",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/171727-senior-full-stack-software-engineer-4",
+   "posted": "2026-12-26T03:21:08.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "About Amplify \n Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K–12 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculum, assessment, and supplemental learning into one coherent high-quality instructional system. A pioneer in education since 2000, Amplify has developed deep relationships in states and districts by partnering with educators to drive implementation quality and improved outcomes. Today, Amplify serves more than 18 million students and teachers across all 50 states and on six continents. For more information, visit Amp",
+   "score": 56,
+   "matched": [
+    "PostgreSQL",
+    "Java",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Docker"
+   ],
+   "missing": [
+    "typescript",
+    "aws",
+    "terraform"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-26T11:22:28.332Z"
+  },
+  {
+   "id": "jc-171176",
+   "source": "Jobicy",
+   "title": "Senior Software Enginner (Full-stack Node + React)",
+   "company": "Airtm",
+   "location": "LATAM",
+   "url": "https://jobicy.com/jobs/171176-senior-software-enginner-full-stack-node-react-2",
+   "posted": "2026-12-24T13:11:17.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "About us: \n Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive.\n The problem is clear: in emerging markets, accessing the dollar economy is difficult. Cross-border payments are slow, expensive, and often lose value to inflation. This limits the potential of millions of talented individuals.\n Airtm’s solution is a swift and comprehensive financial platform that facilitates low-value cross-border payments and local cash-outs. As pioneers in stablecoin-payment infrastructure, Airtm has built the most advanced",
+   "score": 55,
+   "matched": [
+    "PostgreSQL",
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Git"
+   ],
+   "missing": [
+    "typescript",
+    "swift",
+    "aws",
+    "kubernetes",
+    "graphql",
+    "kafka",
+    "ci/cd"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-24T20:31:31.506Z"
+  },
+  {
+   "id": "jc-171483",
+   "source": "Jobicy",
+   "title": "Senior Backend Engineer",
+   "company": "ClickUp",
+   "location": "Bulgaria,  Czechia,  Hungary,  Poland,  Ukraine",
+   "url": "https://jobicy.com/jobs/171483-senior-backend-engineer-22",
+   "posted": "2026-12-25T11:11:46.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "At ClickUp , we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and help redefine what's possible. 🚀\n ClickUp is on the lookout for talented backend engineers to join the Fields squad at ClickUp! Fields is the heart and soul behind our custom task data - think dynamic schemas, high-volume updates, and the flexibility that lets users tailor ClickUp to their individual workflows. We’re building scalable, high-throughput, low-la",
+   "score": 54,
+   "matched": [
+    "SQL",
+    "REST APIs",
+    "JavaScript",
+    "Node.js"
+   ],
+   "missing": [
+    "typescript",
+    "aws"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-25T20:28:31.359Z"
+  },
+  {
+   "id": "jc-171617",
+   "source": "Jobicy",
+   "title": "Infrastructure Software Engineer",
+   "company": "Nebius",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/171617-infrastructure-software-engineer-4",
+   "posted": "2026-12-25T19:21:04.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Any"
+   ],
+   "summary": "About Nebius : \n Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.\n Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.\n Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers ",
+   "score": 52,
+   "matched": [
+    "Python",
+    "REST APIs",
+    "Linux/Windows Server",
+    "Redes"
+   ],
+   "missing": [
+    "ci/cd"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-26T11:22:28.332Z"
+  },
+  {
+   "id": "jc-171318",
+   "source": "Jobicy",
+   "title": "Senior AI Software Engineer, Product",
+   "company": "brightwheel",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/171318-senior-ai-software-engineer-product",
+   "posted": "2026-12-24T23:15:17.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "Our Mission and Opportunity \n Early education is one of the most important determinants of childhood outcomes, a critical support for working families, and a $175B market that remains underserved by modern technology. Brightwheel is the largest, fastest growing, and most loved platform in early ed, trusted by millions of educators and families every day. We are a three-time Cloud 100 company , backed by top investors including Addition, Bessemer, Emerson Collective, Lowercase Capital, Notable Capital, and Mark Cuban. \n Our Team \n Our team is passionate, talented, and customer-focused. We embody our Leadership Principles in our work and culture. We are a distributed team with remote employees",
+   "score": 50,
+   "matched": [
+    "PostgreSQL",
+    "REST APIs",
+    "React",
+    "Git",
+    "Docker"
+   ],
+   "missing": [
+    "typescript",
+    "ruby",
+    "rails",
+    "kotlin",
+    "swift",
+    "aws",
+    "kubernetes",
+    "redis",
+    "ci/cd"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-25T11:52:20.130Z"
+  },
+  {
+   "id": "ro-1139380",
+   "source": "Remote OK",
+   "title": "Pega Developer  (Remote Opportunity)",
+   "company": "Mind Computing",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
+   "posted": "2026-12-21T22:00:07.000Z",
+   "deadline": null,
+   "tags": [
+    "devops"
+   ],
+   "summary": "Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC, Java development, business process management, and enterprise application integrations. The Pega Developer will work closely with solution architects, Business Analysts, and cross-functional teams to deliver secure, scalable, and high-quality solutions within an Agile SAFe environment. \n The candidate must reside within the continental US. \n Responsibilities: \n Design, develop, and maintain enterprise applications using the Pega Platform to support large-scale Healthcare IT systems. \n Complete Pe",
+   "score": 49,
+   "matched": [
+    "SQL",
+    "Java",
+    "REST APIs"
+   ],
+   "missing": [
+    "kubernetes",
+    "ci/cd"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-23T11:55:37.034Z"
+  },
+  {
+   "id": "jc-171401",
+   "source": "Jobicy",
+   "title": "Senior Staff Software Engineer",
+   "company": "Cision",
+   "location": "Bulgaria,  Hungary",
+   "url": "https://jobicy.com/jobs/171401-senior-staff-software-engineer-2",
+   "posted": "2026-12-25T05:13:11.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "At Cision , we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all while making meaningful contributions to the brands we accelerate. \n Join us in shaping the future of communication and building authentic connections that matter. Whether you're solving complex problems or driving bold innovations, your growth is our success, and together, we’ll create the conversations of tomorrow. \n Empower your impact at Cision. Be seen, be understood, be you. \n At Cision, w",
+   "score": 48,
+   "matched": [
+    "C#",
+    "SQL",
+    "PostgreSQL",
+    "MySQL",
+    "Java",
+    "Python",
+    "REST APIs",
+    "Docker"
+   ],
+   "missing": [
+    "aws",
+    "gcp",
+    "kubernetes",
+    "ci/cd"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-25T11:52:20.130Z"
+  },
+  {
+   "id": "jc-171526",
+   "source": "Jobicy",
+   "title": "Senior Software Engineer",
+   "company": "saas.group",
+   "location": "Europe",
+   "url": "https://jobicy.com/jobs/171526-senior-software-engineer-44",
+   "posted": "2026-12-25T13:17:34.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "This role is part of our Ayrshare, one of our growing brands at saas.group .\n Ayrshare offers a unified social media API to post, schedule, analyze, comment, and message across 13+ networks — letting developers integrate social media features in minutes while removing the burden of maintaining multiple native integrations.\n We’re looking for an outstanding backend Engineer who will own critical parts of our technical landscape and build new features for our platform. As a strong individual contributor, you’ll code daily, guide architecture, and ensure our systems remain stable and scalable.\n You’ll work closely with our CEO and a small senior engineering team. Our platform is highly stable (",
+   "score": 47,
+   "matched": [
+    "REST APIs",
+    "React",
+    "Node.js"
+   ],
+   "missing": [
+    "ci/cd"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-25T20:28:31.359Z"
+  },
+  {
+   "id": "jc-171604",
+   "source": "Jobicy",
+   "title": "Mobile Developer",
+   "company": "BJAK",
+   "location": "China",
+   "url": "https://jobicy.com/jobs/171604-mobile-developer-2",
+   "posted": "2026-12-25T18:21:57.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Any"
+   ],
+   "summary": "About BJAK \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.\n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.\n Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day.\n We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking f",
+   "score": 45,
+   "matched": [
+    "REST APIs",
+    "Git"
+   ],
+   "missing": [],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-26T11:22:28.332Z"
+  },
+  {
+   "id": "jc-171233",
+   "source": "Jobicy",
+   "title": "Senior Software Engineer, Backend",
+   "company": "VTEX",
+   "location": "Brazil",
+   "url": "https://jobicy.com/jobs/171233-senior-software-engineer-backend-7",
+   "posted": "2026-12-24T17:11:23.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "ABOUT THE ROLE\n We are proactively seeking a highly skilled Senior Backend Engineer to join our team. The ideal candidate will have experience in developing multi-tenant SaaS solutions and a proven track record in backend development. \n As a Senior Backend Engineer, you will serve as a technical reference for the team, providing guidance and expertise in backend development best practices. You will be responsible for important evolutions of our products in terms of scalability (they're global products!) and product evolution to address main customers demands and market opportunities. Your contributions will directly impact the success and global growth of our organization, making this a trul",
+   "score": 45,
+   "matched": [
+    "C#"
+   ],
+   "missing": [],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-24T20:31:31.506Z"
+  },
+  {
+   "id": "jc-171222",
+   "source": "Jobicy",
+   "title": "Software Engineer",
+   "company": "Modern Treasury",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/171222-software-engineer-20",
+   "posted": "2026-12-24T16:10:49.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Any"
+   ],
+   "summary": "OVERVIEW \n This position can be based out of San Francisco, New York, or remote (we accept candidates from the following states: AZ, CA, CO, CT, FL, GA, HI, IL, MA, MI, MN, MT, NC, NJ, NV, NY, OH, OK, OR, PA, TN, TX, UT, WA, WI ). \n We're looking for Full-Stack Software Engineers who want to help businesses of any size move money worldwide. You will contribute to APIs, banking infrastructure and financial workflows that ensure our customers can adopt and scale with Modern Treasury .\n Whereas most SaaS companies move data, we move money. Our systems must scale to high volumes, with high accuracy and high reliability. Engineers at Modern Treasury design thoughtful design APIs, implement resili",
+   "score": 45,
+   "matched": [
+    "PostgreSQL",
+    "REST APIs",
+    "React",
+    "Git"
+   ],
+   "missing": [
+    "ruby",
+    "rails",
+    "aws",
+    "redis",
+    "ci/cd"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-24T20:31:31.506Z"
+  },
+  {
+   "id": "jc-171274",
+   "source": "Jobicy",
+   "title": "Software Engineer",
+   "company": "HighlightTA",
+   "location": "New Zealand",
+   "url": "https://jobicy.com/jobs/171274-software-engineer-21",
+   "posted": "2026-12-24T20:11:26.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "About the Role \n We're partnering with a growing software company to hire a Software Engineer to join one of their cross-functional product teams: a small group of a Product Manager, a Designer and Engineers who own an area of the product from idea to release. This is a remote role on the Product Engineering team, reporting to the Engineering Manager.\n AI agents write nearly all of the code here, so about 99% of it won't be written by you. Your job is the engineering around it: understanding the problem, thinking through the design, giving agents clear specs and tests, understanding what they build, and reviewing the code that matters most before it ships.\n You'll start on well-defined chang",
+   "score": 44,
+   "matched": [
+    "SQL",
+    "JavaScript",
+    "Git"
+   ],
+   "missing": [
+    "typescript",
+    "aws"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-25T11:52:20.130Z"
+  },
+  {
+   "id": "jc-171240",
+   "source": "Jobicy",
+   "title": "Senior Software Engineer",
+   "company": "Tremendous",
+   "location": "LATAM,  Canada,  USA",
+   "url": "https://jobicy.com/jobs/171240-senior-software-engineer-43",
+   "posted": "2026-12-24T17:12:54.000Z",
+   "deadline": null,
+   "tags": [
+    "Software Engineering",
+    "Senior"
+   ],
+   "summary": "Tremendous is the global platform built for businesses to send payouts - gift cards and money - to anyone, anywhere, instantly. We're trusted by 20,000+ organizations, from startups to giants like Google, GitHub, and Notion, to reach millions of recipients worldwide.\n We're profitable and growing without outside investors. We're fully remote, with a high-documentation, low-meeting culture that leaves more time for the work that matters - and for your life outside it. Our employee NPS sits in the 80s.\n About the role\n What we work on: Customers can send thousands of payouts in a few clicks, but making that simple takes complex engineering. We move billions of dollars through our platform, man",
+   "score": 41,
+   "matched": [
+    "PostgreSQL",
+    "React",
+    "Git"
+   ],
+   "missing": [
+    "typescript",
+    "ruby",
+    "rails"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-24T20:31:31.506Z"
+  },
+  {
+   "id": "ro-1139461",
+   "source": "Remote OK",
+   "title": "Pr Statistical Programmer(SDTM, ADAM, TLF)",
+   "company": "Syneos Health",
+   "location": "Asia",
+   "url": "https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461",
+   "posted": "2026-12-23T14:40:21.000Z",
+   "deadline": null,
+   "tags": [
+    "customer support"
+   ],
+   "summary": "Pr Statistical Programmer(SDTM, ADAM, TLF) \n Syneos HealthÂ® is a leading fully integrated biopharmaceutical solutions organization built to accelerate customer success. We translate unique clinical, medical affairs and commercial insights into outcomes to address modern market realities. Â \n Every day we perform better because of how we work together, as one team, each the best at what we do. We bring a wide range of talented experts together across a wide range of business-critical services that support our business. Every role within Corporate is vital to furthering our vision of Shortening the Distance from Lab to LifeÂ®.\n Discover what our 29,000 employees, across 110 countries already ",
+   "score": 40,
+   "matched": [
+    "SQL"
+   ],
+   "missing": [],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-24T20:31:31.506Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/telus-digital/jobs/full-stack-ai-logic-expert-ai-community-5029362594",
+   "source": "Himalayas",
+   "title": "Full-Stack AI Logic Expert (AI Community)",
+   "company": "TELUS Digital",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/telus-digital/jobs/full-stack-ai-logic-expert-ai-community-5029362594?utm_source=api",
+   "posted": "2026-11-08T04:04:33.000Z",
+   "deadline": "2026-12-06T09:07:10.000Z",
+   "tags": [
+    "Full-Stack-AI-Developer",
+    "AI-Full-Stack-Developer",
+    "Full-Stack-AI-Engineer",
+    "AI-Full-Stack-Engineer",
+    "Full-Stack-AI-Development",
+    "AI-Native-Fullstack-Engineer"
+   ],
+   "summary": "About the Role: \n At TELUS Digital , we are bridging the gap between how a human thinks and how a machine writes code. As a Full-Stack AI Logic Specialist , you will join an elite squad of developers tasked with training AI to master the entire development lifecycle—from front-end interfaces to back-end logic. You aren't just writing code; you are teaching AI how to think like a Senior Engineer. \n Key Responsibilities: \n Logic & Syntax Validation: Audit AI-generated code in Python and JavaScript to ensure it is functional and follows clean-code principles. \n Security Auditing: Evaluate code for common vulnerabilities, such as SQL injection or buffer overflows, to ensure the AI creates secure",
+   "score": 54,
+   "matched": [
+    "SQL",
+    "Java",
+    "Python",
+    "JavaScript",
+    "React"
+   ],
+   "missing": [
+    "c++",
+    "django"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer",
+   "source": "Himalayas",
+   "title": "Junior Software Engineer",
+   "company": "Syd Life AI",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer?utm_source=api",
+   "posted": "2026-11-23T00:20:27.000Z",
+   "deadline": "2026-12-22T09:22:32.000Z",
+   "tags": [
+    "Junior-Backend-Software-Engineer",
+    "Junior-Software-Development",
+    "Software-Engineer",
+    "Developer",
+    "Software-Developer",
+    "Principal-Software-Engineer",
+    "Full-Stack-Engineer",
+    "Software-Engineer-TypeScript"
+   ],
+   "summary": "About Syd Life AI \n We build life quality infrastructure that compounds validated research and action into better living .\n Syd , our companion , draws on 2.7 million+ peer-reviewed studies and 14.3 billion+ person-years of longitudinal data , and turns that evidence into action across nine dimensions of life quality . Every recommendation traces back to its evidence . Syd is available in 30 languages and deployed in 26 countries .\n Privacy and security sit at the centre of how we build : SOC 2 , ISO 27001 , ISO 42001 , GDPR and HIPAA .\n Our goal is to give people their agency back . We hire people who already act that way : you choose the problem , test the idea against the evidence and mea",
+   "score": 49,
+   "matched": [
+    "REST APIs",
+    "JavaScript",
+    "React",
+    "Node.js"
+   ],
+   "missing": [
+    "typescript",
+    "aws"
+   ],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-02T13:01:45.577Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/canonical/jobs/developer-relations-engineer",
+   "source": "Himalayas",
+   "title": "Developer Relations Engineer",
+   "company": "Canonical",
+   "location": "247 países (inclui Mozambique)",
+   "url": "https://himalayas.app/companies/canonical/jobs/developer-relations-engineer?utm_source=api",
+   "posted": "2026-11-19T18:17:23.000Z",
+   "deadline": "2026-12-19T16:59:08.000Z",
+   "tags": [
+    "Developer-Relations",
+    "Developer-Advocacy",
+    "Software-Engineer",
+    "Community-Management",
+    "Technical-Writer",
+    "Developer-Relations-Engineer",
+    "Blockchain-Developer-Relations-Engineer"
+   ],
+   "summary": "As the publisher of Ubuntu we serve millions of developers, building for the cloud, IoT and data science. We aim to make open source easier and more reliable for innovators and enterprises.\n We have created a new Developer Relations team to engage directly with open source communities and developer-centric organisations. We hope both to communicate our vision and products for better open source development experiences, and also to have a better feedback loop from those audiences to shape our offerings and priorities.\n A Developer Relations Engineer is a technical expert, strategist and communicator with deep empathy for developers. This discipline combines practical engineering skills with f",
+   "score": 40,
+   "matched": [
+    "Docker",
+    "Linux/Windows Server"
+   ],
+   "missing": [],
+   "eligible": true,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-12-02T13:01:45.577Z"
+  },
+  {
+   "id": "hi-https://himalayas.app/companies/simpletiger/jobs/web-developer-wordpress-hubspot-u-s-based-remote-contractor",
+   "source": "Himalayas",
+   "title": "Web Developer: WordPress & HubSpot (U.S. Based, Remote Contractor)",
+   "company": "SimpleTiger",
+   "location": "Worldwide",
+   "url": "https://himalayas.app/companies/simpletiger/jobs/web-developer-wordpress-hubspot-u-s-based-remote-contractor?utm_source=api",
+   "posted": "2026-10-29T01:49:10.000Z",
+   "deadline": "2026-11-27T17:03:45.000Z",
+   "tags": [
+    "WordPress-Developer",
+    "Freelance-WordPress-Developer",
+    "Contract-Web-Developer",
+    "HubSpot-Developer",
+    "freelance-web-developer",
+    "WordPress-Marketing-Developer",
+    "Web-Developer"
+   ],
+   "summary": "SimpleTiger is hiring a part-time contract web developer to build, improve, and troubleshoot client websites in WordPress and HubSpot, with the potential to grow into a larger role. \n We’re a B2B SaaS marketing agency helping software companies grow through SEO, content marketing, paid media, and answer engine optimization (AEO). Our clients’ websites are where much of that work comes to life, and we’re looking for a developer who can turn ideas into clean, functional pages quickly. \n As part of our delivery team, you’ll work primarily on client websites, translating designs, campaign concepts, and SEO recommendations into effective web experiences. From building new pages to fixing issues o",
+   "score": 62,
+   "matched": [
+    "PHP",
+    "REST APIs",
+    "JavaScript",
+    "HTML/CSS",
+    "Git"
+   ],
+   "missing": [
+    "wordpress"
+   ],
+   "eligible": false,
+   "local": false,
+   "lang": "en",
+   "firstSeen": "2026-11-24T23:05:38.565Z"
+  }
+ ]
+}
